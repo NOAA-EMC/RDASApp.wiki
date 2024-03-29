@@ -2,6 +2,7 @@
 
 `Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
  cd  RDASApp
+
  git submodule update --init --recursive
  build.sh `
  Build.sh could have various command options. One regular one used on hera is " build.sh -f -a -d -t hera"
