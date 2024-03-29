@@ -1,6 +1,6 @@
  *  In the dir you want to install RDASapp
 
-Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
+git Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
 
  cd  RDASApp
 
