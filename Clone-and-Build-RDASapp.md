@@ -1,11 +1,13 @@
  *  In the dir you want to install RDASapp
 
-`Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
+Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
 
  cd  RDASApp
 
  git submodule update --init --recursive
- build.sh `
+
+ build.sh 
+
  Build.sh could have various command options. One regular one used on hera is " build.sh -f -a -d -t hera"
 
 After the first building including the cmake configuration step, later after having needed module loaded, users could just run "make" command 
