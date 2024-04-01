@@ -1,16 +1,15 @@
- *  In the dir you want to install RDASapp
-
-git Clone --recursive https://github.com/NOAA-EMC/RDASApp.git
-
- cd  RDASApp
-
- git submodule update --init --recursive
-
- build.sh 
-
- Build.sh could have various command options. One regular one used on hera is " build.sh -f -a -d -t hera"
-
-After the first building including the cmake configuration step, later after having needed module loaded, users could just run "make" command 
-in "build" dir. 
-How to do "module loading" , please see "module load" command in the build.sh to get the current information. 
-
+# Building RDASApp on Supported Platforms
+### Currently supported platforms
+* NOAA RDHPCS Orion
+* NOAA RDHPCS Hera
+### Clone RDASApp
+In the directory that you want to install RDASApp:
+```
+git clone --recurse-submodules https://github.com/NOAA-EMC/RDASApp.git
+```
+### Build RDASApp
+```
+cd RDASApp
+./build.sh -f -a -d -t $platform
+```
+where `$platform` is one of the supported options: `orion` or `hera`. Information about the -f -a -d -t and other available options can be found in build.sh
