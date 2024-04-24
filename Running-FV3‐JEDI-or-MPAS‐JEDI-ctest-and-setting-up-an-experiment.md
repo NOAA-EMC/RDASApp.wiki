@@ -5,7 +5,7 @@
 
 ### Currently supported dycores
 * FV3
-* MPAS (coming soon)
+* MPAS
 
 ### Clone and build RDASApp
 Follow the instruction at:
@@ -15,7 +15,8 @@ https://github.com/NOAA-EMC/RDASApp/wiki/Clone-and-Build-RDASapp
 ```
 export SLURM_ACCOUNT=$account # for tcsh use: setenv SLURM_ACCOUNT $account
 cd RDASApp/build
-ctest -R rrfs_fv3jedi_hyb_2022052619
+ctest -VV -R rrfs_fv3jedi_hyb_2022052619
+ctest -VV -R rrfs_mpasjedi_2022052619_Ens3Dvar
 ```
 Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.).
 
@@ -32,17 +33,19 @@ bash ./setup_experiment.sh # edit USER INPUT block before running.
 ```
 
 ### Running your own experiments with the ctest case
-In your newly created experiment directory, you will have a run script `run_fv3jedi_${platform}.sh` which was copied and edited in your directory by the `setup_experiment.sh` script. Just provide this script with a yaml configuration and that is all you need to run a JEDI analysis.
+In your newly created experiment directory, you will have a run script `run_${dycore}jedi_${platform}.sh` which was copied and edited in your directory by the `setup_experiment.sh` script. Just provide this script with a yaml configuration and that is all you need to run a JEDI analysis.
 ```
-sbatch run_fv3jedi_${platform}.sh $inputYaml
+sbatch run_${dycore}jedi_${platform}.sh $inputYaml
 tail -f jedi.log
 ```
-Where `$platform` is one of the supported options: `orion` or `hera` and `$inputYaml` is a yaml like the one provided in the test case `rrfs_fv3jedi_hyb_2022052619.yaml` or `Data/yamls/msonet_singleob_airTemperature.yaml`.
+Where `$platform` is one of the supported options `orion` or `hera`, `dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature.yaml`.
 
-### Visualizing JEDI results
-A simple python script was created for demonstration purposes to visualize the single ob output (results from `sbatch run_fv3jedi_hera.sh Data/yamls/msonet_singleob_airTemperature.yaml`). You can use this as a guide for visualizing your own results.
+### Visualizing Fv3-JEDI results (currently only for FV3-JEDI)
+A simple python script was created for demonstration purposes to visualize the single ob output (results from `sbatch run_fv3jedi_hera.sh testinput/msonet_singleob_airTemperature.yaml`). You can use this as a guide for visualizing your own results.
 ```
 cd rundir-rrfs_fv3jedi_hyb_2022052619
-source envpy
-python jedi-increment.py
+module use RDASApp/modulefiles
+module load EVA/$platform
+python fv3jedi-increment.py
 ```
+Please note that sometimes you may have to run `module load EVA/$platform` twice. It should show (eva) to denote that the EVA conda environment has been activated.
