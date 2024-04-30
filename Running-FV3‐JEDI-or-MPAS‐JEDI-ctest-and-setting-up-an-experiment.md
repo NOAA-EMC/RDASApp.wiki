@@ -34,8 +34,8 @@ Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.)
 ### Getting test case data
 When you build using the `-r` option, it will copy the staged RRFS JEDI data to the following paths. More experiments will be added in the future.
 ```
-RDASApp/bundle/rrfs-test/rundir-rrfs_fv3jedi_hyb_2022052619 # when DYCORE=FV3
-RDASApp/bundle/rrfs-test/rundir-rrfs_mpasjedi_2022052619_Ens3Dvar # when DYCORE=MPAS
+RDASApp/build/rrfs-test/rundir-rrfs_fv3jedi_hyb_2022052619 # when DYCORE=FV3
+RDASApp/build/rrfs-test/rundir-rrfs_mpasjedi_2022052619_Ens3Dvar # when DYCORE=MPAS
 ```
 There is a convienient script to set up your experiment from the ctest data located in the following path. Just make sure to edit the USER INPUT block of the script to set up the experiment to point to your installation of RDASApp as well as to the location of your desired experiment directory, the desired dycore for which you are setting up an experiment for, the platform you are running on, and finally your slurm account information.
 ```
