@@ -11,10 +11,13 @@
 Follow the instruction at:
 https://github.com/NOAA-EMC/RDASApp/wiki/Clone-and-Build-RDASapp
 
-### Load modules for runing ctest
-The compiling can load the modules needed for running. If run ctest with a new terminal, need to load the modules:
+### Load modules for ctest
+The compiling step can load the modules needed for running. 
+If run ctest with a new terminal, need extra steps to load the modules:
+
 `module use modulefiles/`
 `module load RDAS/hera.intel.lua`
+
 Three environmental files are available: `hera.intel.lua  hercules.intel.lua  orion.intel.lua`
 
 ### Run ctest
