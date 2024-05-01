@@ -7,11 +7,11 @@
 * FV3
 * MPAS
 
-### Clone and build RDASApp
+### Cloning and build RDASApp
 Follow the instruction at:
 https://github.com/NOAA-EMC/RDASApp/wiki/Clone-and-Build-RDASapp
 
-### Load modules for ctest
+### Loading modules for ctest
 The compiling step can load the modules needed for running the ctest. If running the ctest with a new terminal, extra steps are needed to load the modules:
 
 ```
@@ -21,7 +21,7 @@ module load RDAS/hera.intel.lua` # platform-dependent, see below
 
 Three environmental files are available: `hera.intel.lua  hercules.intel.lua  orion.intel.lua`
 
-### Run ctest
+### Running ctest
 ```
 export SLURM_ACCOUNT=$account # for tcsh use: setenv SLURM_ACCOUNT $account
 cd RDASApp/build
