@@ -16,7 +16,7 @@ The compiling step can load the modules needed for running the ctest. If running
 
 ```
 module use modulefiles/
-module load RDAS/hera.intel.lua` # platform-dependent, see below
+module load RDAS/hera.intel.lua # platform-dependent, see below
 ```
 
 Three environmental files are available: `hera.intel.lua  hercules.intel.lua  orion.intel.lua`
