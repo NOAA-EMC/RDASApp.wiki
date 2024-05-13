@@ -42,7 +42,7 @@ There is a convenient script to set up your experiment from the above data locat
 cd RDASApp/rrfs-test/scripts
 bash ./setup_experiment.sh # edit USER INPUT block before running.
 ```
-The yaml files for pre-set experiments (same as those used in the ctests) are located in `RDASApp/rrfs-test/testinput` and executables can be found in `RDASApp/build/bin`. 
+The yaml files for pre-set experiments (same as those used in the ctests) are located in `RDASApp/rrfs-test/testinput` and the executables can be found in `RDASApp/build/bin`. 
 
 ### Running your own experiments with the ctest case
 In your newly created experiment directory, you will have a run script `run_${dycore}jedi_${platform}.sh` which was copied and edited in your directory by the `setup_experiment.sh` script. This script runs JEDI using the yaml file defined in setup_experiment.sh, but new tests in the same directory can easily be run by adding a new Yaml file as input to the run script: 
