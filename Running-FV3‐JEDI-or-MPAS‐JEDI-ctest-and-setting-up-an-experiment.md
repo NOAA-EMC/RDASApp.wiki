@@ -28,8 +28,9 @@ cd RDASApp/build
 ctest -VV -R rrfs_fv3jedi_hyb_2022052619
 ctest -VV -R rrfs_fv3jedi_letkf_2022052619
 ctest -VV -R rrfs_mpasjedi_2022052619_Ens3Dvar
+ctest -VV -R rrfs_mpasjedi_2022052619_letkf
 ```
-Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.). We note that an LETKF case for MPAS-JEDI is forthcoming, and more experiments will be added in the future. 
+Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.). We note that more experiments will be added in the future. 
 
 ### Getting test case data
 When you build using the `-r` option, it will copy the staged RRFS JEDI data to the following paths:
