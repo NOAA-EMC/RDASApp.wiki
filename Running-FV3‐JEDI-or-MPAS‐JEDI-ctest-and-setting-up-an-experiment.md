@@ -55,7 +55,7 @@ Where `$platform` is one of the supported options `orion` or `hera`, `$dycore` i
 ### Visualizing results
 Simple scripts were created for demonstration purposes to visualize the single observation output (results from `sbatch run_${dycore}jedi_${platform}.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). For example, to plot single observation experiment results for FV3-JEDI: 
 ```
-cd rundir-rrfs_fv3jedi_hyb_2022052619
+cd rrfs-data_fv3jedi_2022052619
 module use RDASApp/modulefiles
 module load EVA/$platform
 python fv3jedi_increment_singleob.py 
@@ -63,13 +63,11 @@ python fv3jedi_increment_singleob.py
 
 An example plotting script is also included to plot increments for the full domain (i.e., not for single observation tests). Please note that the User Input section of the `fv3jedi_increment_fulldom.py` script needs to be edited whether you are plotting LETKF or variational-based results (either hybrid of EnVar). For example, to plot LETKF results: 
 ```
-cd rundir-rrfs_fv3jedi_letkf_2022052619
+cd rrfs-data_fv3jedi_2022052619
 module use RDASApp/modulefiles
 module load EVA/$platform
 python fv3jedi_increment_fulldom.py
 ```
-
-Please note that sometimes you may have to run `module load EVA/$platform` twice. It should show (eva) to denote that the EVA conda environment has been activated. You can use this as a guide for visualizing your own results. 
 
 ### Adding new ctests
 New ctests that use the same staged input data can be easily added through a two step process. First, a new yaml file needs to be created a put in `RDASApp/rrfs-test/testinput`. Second, you also need to modify `RDASApp/rrfs-test/CMakeLists.txt` under either the `FV3_DYCORE` or `MPAS_DYCORE` section, depending on which dynamical core this test is for. The new test name should be added under the `rrfs_${dycore}jedi_tests` list (the name will be the same as the new yaml file without the extension). Then, the corresponding executable also needs to be added under the `rrfs_${dycore}jedi_exes` list. Once these steps are done, you can rebuild RDASApp and run your new ctest. 
