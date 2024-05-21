@@ -85,7 +85,7 @@ sbatch run_gsi_${platform}.sh
 
 After GSI has finished running, you will need to use the diag files to create the GSI-based IODA files
 ```
-bash run_gsi_ncdiag.sh ${diag} # Edit this script. Currently assumes sfc conv obs.
+bash run_gsi_ncdiag_${platform}.sh ${diag} # Edit this script. Currently assumes sfc conv obs.
 ```
 where `${diag}` is the name of your diagnostic file, for example: `diag_conv_t_ges.2022052619`. This will create a GSI-IODA file in `obsout/`. The file named is like `sfc_tsen_obs_2022052619.nc4` for surface temperature obs, for example.
 
@@ -95,7 +95,7 @@ Note: If this script fails, it could be that your obstype is not in the script l
 ```
 cd ${YOUR_EXPERIMENT_DIR}/rundir-rrfs_fv3jedi_hyb_2022052619
 cp ${YOUR_EXPERIMENT_DIR}/gsi_2022052619/obsout/${GSI-IODA} .
-sbatch run_fv3jedi_hera.sh $yaml # make sure your yaml points to the GSI-IODA file on previous line
+sbatch run_fv3jedi_${platform}.sh $yaml # make sure your yaml points to the GSI-IODA file on previous line
 ```
 
 ### Validation (non-EVA tools)
@@ -104,9 +104,16 @@ For quick sanity checks, there is a convienient python script to plot hofx ratio
 cd ${YOUR_EXPERIMENT_DIR}/rrfs-data_fv3jedi_2022052619
 module use ${YOUR_PATH_TO_RDASAPP}/modulefiles
 module load EVA/${platform}
-python fv3jedi_gsi_hofx_validation.py ${diag} ${variable} ${obtype}
+python fv3jedi_gsi_validation.py -d ${diag} -v ${variable} -o ${obtype}
 ```
 where `${diag}` is the JEDI diag file like `MSONET_hofxs_${variable}_2022052619.nc4`, `${variable}` is a variable name such as airTemperature, specificHumidity, etc. and `${obtype}` is the BUFR ob types such as 188 for mesonet state variables or 288 for mesonet wind variables.
 
 ### Validation (EVA)
-Coming soon
+A helper script (`run_eva_hera.sh`) is provided to get users started running EVA and meant for demonstration purposes. The script that is included assumes mesonet data, but could be easily modified to run other observation types.
+```
+cd ${YOUR_EXPERIMENT_DIR}/eva
+ln -sf ../rrfs-data_fv3jedi_2022052619/msonet_airTemperature.yaml .
+ln -sf ../rrfs-data_fv3jedi_2022052619/MSONET_hofxs_airTemperature_2022052619.nc4 .
+bash run_eva_hera.sh eva_mesonet_MSONET_hofxs_airTemperature_2022052619.yaml
+```
+Once finished, EVA will create three subdirectories containting a variety of validation figures:  observation_scatter_plots, histograms, and map_plots.
