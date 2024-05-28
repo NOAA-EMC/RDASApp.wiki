@@ -1,4 +1,3 @@
-# Running FV3-JEDI or MPAS-JEDI ctest and setting up an experiment
 ### Currently supported platforms
 * NOAA RDHPCS Hera
 * NOAA RDHPCS Orion
@@ -38,22 +37,23 @@ When you build using the `-r` option, it will copy the staged RRFS JEDI data to 
 RDASApp/bundle/rrfs-test-data/rrfs-data_fv3jedi_2022052619 # when DYCORE=FV3
 RDASApp/bundle/rrfs-test-data/rrfs-data_mpasjedi_2022052619 # when DYCORE=MPAS
 ```
-There is a convenient script to set up your experiment from the above data located at `RDASApp/rrfs-test/scripts/setup_experiment.sh`. Just make sure to edit the USER INPUT block of the script to set up the experiment to point to your installation of RDASApp as well as to the location of your desired experiment directory, the desired dycore for which you are setting up an experiment for, the platform you are running on, and finally your slurm account information.
+There is a convenient script to set up your experiment from the above data located at `RDASApp/rrfs-test/scripts/setup_experiment.sh`. Just make sure to edit the USER INPUT block of the script to set up the experiment including the path to your installation of RDASApp in addition to other required settings.
+
 ```
 cd RDASApp/rrfs-test/scripts
 bash ./setup_experiment.sh # edit USER INPUT block before running.
 ```
 
 ### Running your own experiments with the ctest case
-In your newly created experiment directory, you will have a run script `run_${dycore}jedi_${platform}.sh` which was copied and edited in your directory by the `setup_experiment.sh` script. This script runs JEDI using the yaml file defined in setup_experiment.sh, but new tests in the same directory can easily be run by adding a new Yaml file as input to the run script: 
+In your newly created experiment directory, you will have a run script `run_${dycore}jedi.sh` which was copied and edited in your directory by the `setup_experiment.sh` script. This script runs JEDI using the yaml file defined in setup_experiment.sh, but new tests in the same directory can easily be run by adding a new Yaml file as input to the run script: 
 ```
-sbatch run_${dycore}jedi_${platform}.sh $inputYaml
+sbatch run_${dycore}jedi.sh $inputYaml
 tail -f jedi.log
 ```
-Where `$platform` is one of the supported options `orion` or `hera`, `$dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`.
+Where `$dycore` is one of `fv3` or `mpas` and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`.
 
 ### Visualizing results
-Simple scripts were created for demonstration purposes to visualize the single observation output (results from `sbatch run_${dycore}jedi_${platform}.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). For example, to plot single observation experiment results for FV3-JEDI: 
+Sample scripts were created for demonstration purposes to visualize the single observation output (results from `sbatch run_${dycore}jedi.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). For example, to plot single observation experiment results for FV3-JEDI: 
 ```
 cd rrfs-data_fv3jedi_2022052619
 module use RDASApp/modulefiles
@@ -66,7 +66,7 @@ An example plotting script is also included to plot increments for the full doma
 cd rrfs-data_fv3jedi_2022052619
 module use RDASApp/modulefiles
 module load EVA/$platform
-python fv3jedi_increment_fulldom.py
+python fv3jedi_increment_singleob.py
 ```
 
 ### Adding new ctests
