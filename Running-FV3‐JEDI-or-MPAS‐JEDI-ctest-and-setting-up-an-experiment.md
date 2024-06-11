@@ -1,6 +1,8 @@
 ### Currently supported platforms
 * NOAA RDHPCS Hera
+* NOAA RDHPCS Jet
 * NOAA RDHPCS Orion
+* NOAA RDHPCS Hercules
 
 ### Currently supported dycores
 * FV3
@@ -8,7 +10,7 @@
 
 ### Cloning and build RDASApp
 Follow the instruction at:
-https://github.com/NOAA-EMC/RDASApp/wiki/Clone-and-Build-RDASapp
+https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md
 
 ### Loading modules for ctest
 The compiling step can load the modules needed for running the ctest. If running the ctest with a new terminal, extra steps are needed to load the modules:
