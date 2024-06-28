@@ -9,4 +9,4 @@ Under development
 
 *[Running FV3‐JEDI Hofx Validation](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-Hofx-Validation)
 
-[Hofx and ObError Validation Demo](https://docs.google.com/document/d/1ZlHp1YI4BM3YXWCrKSA2RWRpTNKEXRO0zbkW0xw-ZAQ/edit#heading=h.3x6msqth05nj)
+[Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
