@@ -2,7 +2,7 @@ The RDASApp includes many JEDI components through submodules. This is good for a
 
 Per the RDASApp policy, code changes in submodules should be committed to its own repository directly and the RDASApp only needs to point to a correct commit hash. Hence `ignore=all` is added for all submodules (see [issue #104](https://github.com/NOAA-EMC/RDASApp/issues/104) and [PR#105](https://github.com/NOAA-EMC/RDASApp/pull/105)) to speedup all git operations under the RDASApp repository.
 
-Under this context, users will not be able to see the submodule changes when running `git status`, but users can still stage (`git add`) and commit if a submodule HEAD changes. Here are several quick useful commands/tips when dealing with RDASApp submodules:
+Under this context, users will not be able to see the submodule changes when running `git status` in RDASApp, but users can still stage (`git add`) and commit if a submodule HEAD changes. Here are several quick useful commands/tips when dealing with RDASApp submodules:
 
 1. check the submodule hashes in the submodule HEAD (e.g. the HEAD commit under sorc/ufo/ as if you run `git status` there):  
 `git submodule status sorc/ufo`   
