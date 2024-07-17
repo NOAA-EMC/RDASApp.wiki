@@ -12,7 +12,7 @@ Under this context, users will not be able to see the submodule changes when run
 
 You may replace sorc/ufo with other submodules, such as sorc/mpas, sorc/saber, etc.  
 
-If hash1 and hash2 are different, it means the submodule has been checkout to a commit other than from what is recorded in the RDASApp HEAD.
+If hash1 and hash2 are different, it means the submodule has been checkout to a commit other than what is recorded in the RDASApp HEAD.
 Usually, git will display a "+" sign before the output from `git submodule status` to remind that submodules has been changed, e.g.:
 ```
 [Jet|fe4 RDASApp]$ git ls-tree HEAD sorc/ufo
