@@ -91,4 +91,4 @@ You should be able to see the `(eva)` text at the beginning of your command line
 python mpasjedi_increment_singleob.py
 python mpasjedi_spread.py
 ```  
-If you have any questions on this MPASJEDI test case, you may create an issue at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
+If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
