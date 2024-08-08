@@ -22,7 +22,6 @@ sbatch run_jedi.sh
 **NOTE:**  
 The first few lines of `run_jedi.sh` are as follows:
 ```
-#! /bin/sh
   1 #! /bin/sh
   2 #SBATCH --account=rtrr
   3 #SBATCH --qos=batch
