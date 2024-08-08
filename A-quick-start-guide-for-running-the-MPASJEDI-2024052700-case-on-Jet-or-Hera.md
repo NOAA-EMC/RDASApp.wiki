@@ -20,21 +20,23 @@ vi run_jedi.sh  # make sure you use the correct account, qos, partition and rese
 sbatch run_jedi.sh
 ```  
 **NOTE:**  
-The first few lines of `run_jedi.sh` looks like this:
+The first few lines of `run_jedi.sh` are as follows:
 ```
 #! /bin/sh
-#SBATCH --account=rtrr
-#SBATCH --qos=batch
-###SBATCH --partition=kjet
-###SBATCH --reservation=rrfsens
-#SBATCH --ntasks=120
+  1 #! /bin/sh
+  2 #SBATCH --account=rtrr
+  3 #SBATCH --qos=batch
+  4 ###SBATCH --partition=kjet
+  5 ###SBATCH --reservation=rrfsens
+  6 #SBATCH --ntasks=120
 ```
-1. You don't need to specify `partition` and `reservation` on Hera, so leave the comments `###` as is.  
-2. You may need to specify `#SBATCH --partition=kjet` on Jet. 
-3. If you have reservation allocation, you can set it up, such as `#SBATCH --reservation=rrfsens`. If you don't know what a "reservation" is, just ignore it and don't need to make any changes.   
+1. You don't need to specify `partition` and `reservation` on Hera, so leave line 3 and line 4 as is.  
+2. You may need to specify `#SBATCH --partition=kjet` on Jet (remove `##` in line 4)  
+3. If you have reservation allocation on Jet, you can set it up, such as `#SBATCH --reservation=rrfsens` in line 5.  
+If you don't know what a "reservation" is, just ignore it and don't need to make any changes.   
 
 ## 3. Run the `atl12km` configuration 
-Follows the above step, but replace this command:  
+Follow the above step, but replace the following command:  
 `./link_mpasjedi_expr.sh`  
 with  
 `./link_mpasjedi_expr.sh atl12km`    
