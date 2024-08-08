@@ -13,7 +13,7 @@ cd RDASApp # make sure you are under the top directory of RDASApp
 cd rrfs-test/scripts
 ./link_mpasjedi_expr.sh
 ```   
-This will create an experiment directory at `RDASApp/expr/mpas_2024052700`, change to that directory and you are read to run a single observation 3DEnVar MPASJEDI experiment.   
+This will create an experiment directory at `RDASApp/expr/mpas_2024052700`, change to that directory and you are ready to run a single observation 3DEnVar MPASJEDI experiment.   
 ```
 cd ../../expr/mpas_2024052700
 vi run_jedi.sh  # make sure you use the correct account, qos, partition and reservation)
