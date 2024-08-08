@@ -54,7 +54,7 @@ First load the `EVA` python environment from the experiment directory as follows
 module use ../../modulefiles
 module load EVA/hera  # or EVA/jet
 ```  
-You should be able to the `(eva)` text at the beginning of your command lines now. Then you can run the following commands:   
+You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands:   
 ```
 python mpasjedi_increment_singleob.py
 python mpasjedi_spread.py
