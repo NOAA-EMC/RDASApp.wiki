@@ -72,7 +72,9 @@ And then because I cannot write to Ming's directory, I set `expdir `in Line 16 t
  
 This will set up an experiment directory for me to test Ming's recent updates.
 
-## 5. Generate new bump localization files:  
+**NOTE:**  DON'T modify `exprname` as it is a reserved keyword to determine which set of fix files should be linked to expdir.
+
+## 5. Generate new bump localization files  
 At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it using `sbatch run_bump.sh`   
 
 ## 6. Make some plots
