@@ -37,12 +37,44 @@ The first few lines of `run_jedi.sh` looks like this:
 Follows the above step, but replace this command:  
 `./link_mpasjedi_expr.sh`  
 with  
-`./link_mpasjedi_expr.sh atl12km`  
+`./link_mpasjedi_expr.sh atl12km`    
+   
+If you want to learn more about what `atl12km` is, you may want to check [this link](https://github.com/NOAA-EMC/RDASApp/issues/119).  
 
-## 4. Generate new bump localization files:  
+## 4. Use pre-built executables from other RDASApp clones and/or create a customized experiment directory  
+The first few lines of `link_mpasjedi_expr.sh` are as follows:   
+```
+  1 #!/bin/bash
+  2 RDASApp=$( git rev-parse --show-toplevel 2>/dev/null )
+  3 if [[ -z ${RDASApp} ]]; then
+  4   echo "Not under a clone of RDASApp!"
+  5   echo "Please delete line 2-7 and set RDASApp variable mannually"
+  6   exit
+  7 fi
+  8 
+  9 #RDASApp="/path/to/RDASApp"  # set this variable if line2-7 was removed
+ 10 BUMPLOC="conus12km-401km11levels"
+ 11 exprname="mpas_2024052700"
+ 12 if [[ "$1" == "atl12km" ]]; then
+ 13   BUMPLOC="atl12km-401km11levels"
+ 14   exprname="atl_2024052700"
+ 15 fi
+ 16 expdir=${RDASApp}/expr/${exprname}_2  # can be set to any directory
+```
+You can remove lines 2-8, and uncomment line 9 to set the `RDASApp` variable to use another clone.   
+   
+For example, if I want to test Ming's updates which sync all submodules to the latest JCSDA ones, I can set `RDASApp` in line 9 to: 
+`RDASApp=/scratch1/BMC/wrfruc/mhu/jedi/sync/RDASApp`   
+   
+And then because I cannot write to Ming's directory, I set `expdir `in Line 16 to:  
+`expdir=/scratch1/BMC/wrfruc/gge/RDASApp/expr/mpas_2024052700_sync`
+ 
+This will set up an experiment directory for me to test Ming's recent updates.
+
+## 5. Generate new bump localization files:  
 At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it by `sbatch run_bump.sh`   
 
-## 5. Make some plots
+## 6. Make some plots
 Three plotting python scripts are available in the experiment directory:  
 ```
 mpasjedi_increment_singleob.py
