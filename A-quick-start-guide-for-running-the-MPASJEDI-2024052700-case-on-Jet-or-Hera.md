@@ -60,7 +60,7 @@ The first few lines of `link_mpasjedi_expr.sh` are as follows:
  13   BUMPLOC="atl12km-401km11levels"
  14   exprname="atl_2024052700"
  15 fi
- 16 expdir=${RDASApp}/expr/${exprname}_2  # can be set to any directory
+ 16 expdir=${RDASApp}/expr/${exprname}  # can be set to any directory
 ```
 You can remove lines 2-8, and uncomment line 9 to set the `RDASApp` variable to use another clone.   
    
@@ -73,10 +73,10 @@ And then because I cannot write to Ming's directory, I set `expdir `in Line 16 t
 This will set up an experiment directory for me to test Ming's recent updates.
 
 ## 5. Generate new bump localization files:  
-At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it by `sbatch run_bump.sh`   
+At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it using `sbatch run_bump.sh`   
 
 ## 6. Make some plots
-Three plotting python scripts are available in the experiment directory:  
+Three Python plotting scripts are available in the experiment directory:  
 ```
 mpasjedi_increment_singleob.py
 mpasjedi_increment_fulldom.py
@@ -87,9 +87,10 @@ First load the `EVA` python environment from the experiment directory as follows
 module use ../../modulefiles
 module load EVA/hera  # or EVA/jet
 ```  
-You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands:   
+You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands to generate figures:   
 ```
 python mpasjedi_increment_singleob.py
 python mpasjedi_spread.py
 ```  
+   
 If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
