@@ -34,7 +34,24 @@ The first few lines of `run_jedi.sh` are as follows:
 3. If you have reservation allocation on Jet, you can set it up, such as `#SBATCH --reservation=rrfsens` in line 5.  
 If you don't know what a "reservation" is, just ignore it and don't need to make any changes.   
 
-## 3. Run the `atl12km` configuration 
+## 3. Make some plots
+Three Python plotting scripts are available in the experiment directory:  
+```
+mpasjedi_increment_singleob.py
+mpasjedi_increment_fulldom.py
+mpasjedi_spread.py
+```  
+First load the `EVA` python environment from the experiment directory as follows:
+```
+module use ../../modulefiles
+module load EVA/hera  # or EVA/jet
+```  
+You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands to generate figures:   
+```
+python mpasjedi_increment_singleob.py
+python mpasjedi_spread.py
+```  
+## 4. Run the `atl12km` configuration 
 Follow the above step, but replace the following command:  
 `./link_mpasjedi_expr.sh`  
 with  
@@ -42,7 +59,7 @@ with
    
 If you want to learn more about what `atl12km` is, you may want to check [this link](https://github.com/NOAA-EMC/RDASApp/issues/119).  
 
-## 4. Use pre-built executables from other RDASApp clones and/or create a customized experiment directory  
+## 5. Use pre-built executables from other RDASApp clones and/or create a customized experiment directory  
 The first few lines of `link_mpasjedi_expr.sh` are as follows:   
 ```
   1 #!/bin/bash
@@ -74,25 +91,7 @@ This will set up an experiment directory for me to test Ming's recent updates.
 
 **NOTE:**  DON'T modify `exprname` as it is a reserved keyword to determine which set of fix files should be linked to expdir.
 
-## 5. Generate new bump localization files  
+## 6. Generate new bump localization files  
 At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it using `sbatch run_bump.sh`   
-
-## 6. Make some plots
-Three Python plotting scripts are available in the experiment directory:  
-```
-mpasjedi_increment_singleob.py
-mpasjedi_increment_fulldom.py
-mpasjedi_spread.py
-```  
-First load the `EVA` python environment from the experiment directory as follows:
-```
-module use ../../modulefiles
-module load EVA/hera  # or EVA/jet
-```  
-You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands to generate figures:   
-```
-python mpasjedi_increment_singleob.py
-python mpasjedi_spread.py
-```  
    
 If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
