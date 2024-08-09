@@ -93,5 +93,22 @@ This will set up an experiment directory for me to test Ming's recent updates.
 
 ## 6. Generate new bump localization files  
 At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it using `sbatch run_bump.sh`   
+
+## 7. assimilate other observations 
+The following ioda observation files are available under the `data/obs` subdirectory of the experiment directory: 
+```
+ioda_adpsfc.nc
+ioda_adpupa.nc
+ioda_aircraft.nc
+ioda_ascatw.nc
+ioda_gpsipw.nc
+ioda_mesonet.nc
+ioda_profiler.nc
+ioda_rassda.nc
+ioda_satwnd.nc
+```
+One can try to assimilate these observations. We have not tested them so no assimilation yaml files are available for these at the moment.  
+Example yaml files may be find under `RDASApp/sorc/mpas-jedi/test/testinput` 
    
-If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
+
+*If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
