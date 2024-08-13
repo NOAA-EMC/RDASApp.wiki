@@ -7,10 +7,12 @@ Under development
 
 *[Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)
 
+*[Running the MPAS-JEDI 27 May 2024 test case](https://github.com/NOAA-EMC/RDASApp/wiki/A-quick-start-guide-for-running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
+
 *[Running FV3‐JEDI Hofx Validation](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-Hofx-Validation)
 
-[Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
+*[Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
 
-[work with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/work-with-RDASApp-submodules)
+*[Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/work-with-RDASApp-submodules)
 
-[Run BUFR2IODA Converter](https://docs.google.com/document/d/1PQqM_CmoNWpd8xtDx0nNVnOkxNFmJaGrk8CD-WunVjM/edit?pli=1)
+*[Running BUFR2IODA Converter](https://docs.google.com/document/d/1PQqM_CmoNWpd8xtDx0nNVnOkxNFmJaGrk8CD-WunVjM/edit?pli=1)
