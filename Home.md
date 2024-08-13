@@ -7,6 +7,8 @@ Under development
 
 *[Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)
 
+*[Guide to using the RDAS "super" executables](https://github.com/NOAA-EMC/RDASApp/wiki/Guide-to-using-the-RDAS-%22super%22-executables)
+
 *[Running the MPAS-JEDI 27 May 2024 test case](https://github.com/NOAA-EMC/RDASApp/wiki/A-quick-start-guide-for-running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
 
 *[Running FV3‐JEDI Hofx Validation](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-Hofx-Validation)
