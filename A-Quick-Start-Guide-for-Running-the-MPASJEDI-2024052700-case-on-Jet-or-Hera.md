@@ -4,10 +4,10 @@ If you want to run the FV3JEDI cases or the hofx validation, please check the fo
 *[Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)  _(You can also follow the left link to set up the MPASJEDI 2024052700 conus12km case if you choose to do so)_     
 *[Running FV3‐JEDI Hofx Validation](Running-FV3%E2%80%90JEDI-Hofx-Validation)
 
-## 1. clone and build RDASApp   
+## 1. Clone and build RDASApp   
 Follow this instruction: https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md
 
-## 2. A quick start by running `link_mpasjedi_expr.sh`  
+## 2. A quick start guide using `link_mpasjedi_expr.sh`  
 ```
 cd RDASApp # make sure you are under the top directory of RDASApp
 cd rrfs-test/scripts
@@ -51,7 +51,7 @@ You should be able to see the `(eva)` text at the beginning of your command line
 python mpasjedi_increment_singleob.py
 python mpasjedi_spread.py
 ```  
-## 4. Run the `atl12km` configuration 
+## 4. Running the `atl12km` configuration 
 Follow the above step, but replace the following command:  
 `./link_mpasjedi_expr.sh`  
 with  
@@ -59,7 +59,7 @@ with
    
 If you want to learn more about what `atl12km` is, you may want to check [this link](https://github.com/NOAA-EMC/RDASApp/issues/119).  
 
-## 5. Use pre-built executables from other RDASApp clones and/or create a customized experiment directory  
+## 5. Using pre-built executables from other RDASApp clones and/or create a customized experiment directory  
 The first few lines of `link_mpasjedi_expr.sh` are as follows:   
 ```
   1 #!/bin/bash
@@ -91,10 +91,10 @@ This will set up an experiment directory for me to test Ming's recent updates.
 
 **NOTE:**  DON'T modify `exprname` as it is a reserved keyword to determine which set of fix files should be linked to expdir.
 
-## 6. Generate new bump localization files  
+## 6. Generating new BUMP localization files  
 At the experiment directory, you can edit the `run_bump.sh` files as in step 2 and then run it using `sbatch run_bump.sh`   
 
-## 7. assimilate other observations 
+## 7. Assimilating other observation types 
 The following ioda observation files are available under the `data/obs` subdirectory of the experiment directory: 
 ```
 ioda_adpsfc.nc
@@ -110,5 +110,26 @@ ioda_satwnd.nc
 One can try to assimilate these observations. We have not tested them so no assimilation yaml files are available for these at the moment.  
 Example yaml files may be find under `RDASApp/sorc/mpas-jedi/test/testinput` 
    
+## 8. Running LETKF or GETKF 
+
+By default, the `run_jedi.sh` script runs EnVar using the input file `rrfs_mpasjedi_2024052700_Ens3Dvar.yaml`. YAML files are also available to run local ensemble DA applications including LETKF and GETKF for this MPAS-JEDI test case: 
+
+```
+rrfs_mpasjedi_2024052700_letkf.yaml
+rrfs_mpasjedi_2024052700_getkf.yaml
+```
+
+These ensemble DA solvers can be run in the same experiment directory configured by `link_mpasjedi_expr.sh`. To change from running EnVar to LETKF/GETKF, you will need to edit `run_jedi.sh` script to 1) select the `inputfile` corresponding to the solver of preference, and 2) change the `srun` command at the bottom to now run `mpasjedi_enkf.x` instead of `mpasjedi_variational.x`. 
+
+Then simply submit the job using: 
+
+```
+sbatch run_jedi.sh
+```
+
+If successful, two files will be created in the run directory including `bg.2024-05-27_00.00.00.nc` and `ana.2024-05-27_00.00.00.nc` containing the ensemble mean background and analysis files, respectively. 
+
+Furthermore, the `mpasjedi_increment_singleob.py` and `mpasjedi_increment_fulldom.py` python scripts also have options to plot increments between the analysis and ensemble mean background (instead of between the analysis and background control member). To plot these increments for LETKF/GETKF, you must open these scripts and then uncomment the lines that say `FOR LETKF` on them. 
+
 
 *If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
