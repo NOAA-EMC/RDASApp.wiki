@@ -132,4 +132,4 @@ If successful, two files will be created in the run directory including `bg.2024
 Furthermore, the `mpasjedi_increment_singleob.py` and `mpasjedi_increment_fulldom.py` python scripts also have options to plot increments between the analysis and ensemble mean background (instead of between the analysis and background control member). To plot these increments for LETKF/GETKF, you must open these scripts and then uncomment the lines that say `FOR LETKF` on them. 
 
 
-*If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov. 
+*If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov or Samuel.Degelia@noaa.gov. 
