@@ -127,7 +127,24 @@ Then simply submit the job using:
 sbatch run_jedi.sh
 ```
 
-If successful, two files will be created in the run directory including `bg.2024-05-27_00.00.00.nc` and `ana.2024-05-27_00.00.00.nc` containing the ensemble mean background and analysis files, respectively. 
+If successful, two files will be created in the run directory including `bkg.2024-05-27_00.00.00.nc` and `ana.2024-05-27_00.00.00.nc` containing the ensemble mean background and analysis files, respectively. 
+
+The current yaml configurations only output the ensemble mean analyses. If you want to update the ensemble members, you must set the following line in the yaml: 
+
+```
+driver:
+  save posterior ensemble: true
+```
+
+Additionally, you must also modify the `output` section as follows: 
+
+```
+output: 
+  filename: ./ana.%{member}%.2024-05-27_00.00.00.nc
+  stream name: analysis
+```
+
+The above setting will output the ensemble member analyses to the main run directory with names like `ana.001.2024-05-27_00.00.00.nc`, `ana.002.2024-05-27_00.00.00.nc`, etc. The location and output names of the analyses can be changed by further modifying `filename` above. 
 
 Furthermore, the `mpasjedi_increment_singleob.py` and `mpasjedi_increment_fulldom.py` python scripts also have options to plot increments between the analysis and ensemble mean background (instead of between the analysis and background control member). To plot these increments for LETKF/GETKF, you must open these scripts and then uncomment the lines that say `FOR LETKF` on them. 
 
