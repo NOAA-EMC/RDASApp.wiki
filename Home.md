@@ -5,6 +5,8 @@ Under development
 
 *[Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
+*[RDASApp code management policy](RDASApp-code-management-policy.md)
+
 *[Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)
 
 *[Guide to using the RDAS "super" executables](https://github.com/NOAA-EMC/RDASApp/wiki/Guide-to-using-the-RDAS-%22super%22-executables)
