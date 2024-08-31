@@ -1,7 +1,7 @@
 1. Developers are expected to make a personal fork, make changes on the fork, and create PRs to the authoritative repo. DO NOT push personal branches to the authoritative repo.
 
 2. To discuss any problems/issues, you should make sure that you can repeat the problem by starting with a fresh clone.
-This is because RDASApp uses lots of submodules, it is very easy for those submodules to get unsynced, and then people actually discuss different things. 
+This is because RDASApp uses lots of submodules, it is very easy for those submodules to get unsynced in your working copy, and then people actually discuss different things.
 
 3. Every PR involving code changes should conduct rrfs-tests on Hera/Jet/Orion/Hercules from a fresh clone and paste the test results including the test location to the PR page.
 
