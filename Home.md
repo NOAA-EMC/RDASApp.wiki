@@ -17,6 +17,6 @@ Under development
 
 *[Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
 
-*[Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/work-with-RDASApp-submodules)
+*[Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 *[Running BUFR2IODA Converter](https://docs.google.com/document/d/1PQqM_CmoNWpd8xtDx0nNVnOkxNFmJaGrk8CD-WunVjM/edit?pli=1)
