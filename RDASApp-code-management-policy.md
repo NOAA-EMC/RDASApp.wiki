@@ -1,13 +1,13 @@
 1. Developers are expected to make a personal fork, make changes on the fork, and create PRs to the authoritative repo.  
 **DO NOT push personal branches to the authoritative repo**.
 
-2. To discuss any problems/issues, developers should make sure they can repeat the problem by starting with a fresh clone.
+2. To discuss any RDASApp problems/issues, developers should first make sure they can repeat the problem by starting with a fresh clone.
 This is because RDASApp uses lots of submodules, it is very easy for those submodules to get unsynced and inconsistent in your working copy, and then people actually discuss different things.  
 &emsp;&emsp;&emsp;&emsp;(_If you would like to get help syncing submodules on your local working copy, Guoqing.Ge@noaa.gov can help_)
 
 3. Each PR will require at least one approval before a merge. It is preferred that GSL developers' PRs get at least one approval from EMC and EMC developers' PRs get at lease one approval from GSL.
 
-4. Besides a regular review, each reviewer is encouraged to follow the example in step 5 to run the rrfs CTest outputs in at least one RDHPCS and paste the outputs into the PR page.
+4. Besides a regular review, each reviewer is encouraged to follow the example in step 5 to run the rrfs CTests in at least one RDHPCS platform and paste the outputs into the PR page.
 
 5. Every PR involving code/script changes should conduct rrfs-tests on Hera/Jet/Orion/Hercules **from a fresh clone** and paste the test results and the test location to the PR page.
 
@@ -20,9 +20,9 @@ _You only need to clone `rdas_build_test `once._
 Then enter rdas_build_test/ and run `build_test.sh` as follows: 
 ```
 cd rdas_build_test
-./build_test.sh guoqing-noaa simplify rtrr
+./build_test.sh guoqing-noaa hotfix rtrr
 ```
 The usage of build_test.sh is as follows:
 `./build_test.sh github_name branch_name account_name`  
 
-In the above example, `guoqing-noaa` is the github account name, `simplify` is the branch name and `rtrr` is the slurm account to be used on Hera.
+In the above example, `guoqing-noaa` is the github account name, `hotfix` is the branch name and `rtrr` is the slurm account to be used on Hera.
