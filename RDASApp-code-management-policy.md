@@ -19,10 +19,10 @@ _You only need to clone `rdas_build_test `once._
 
 Then enter rdas_build_test/ and run `build_test.sh` as follows: 
 ```
-cd rdas_build_test
 ./build_test.sh guoqing-noaa hotfix rtrr
 ```
 The usage of build_test.sh is as follows:
 `./build_test.sh github_name branch_name account_name`  
 
-In the above example, `guoqing-noaa` is the github account name, `hotfix` is the branch name and `rtrr` is the slurm account to be used on Hera.
+In the above example, `guoqing-noaa` is the github account name, `hotfix` is the branch name and `rtrr` is the slurm account to be used on Hera.  
+**This will help test a few PRs/forks/branches at the same time** with a minimum effort. 
