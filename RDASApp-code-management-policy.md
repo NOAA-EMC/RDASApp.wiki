@@ -7,12 +7,10 @@ This is because RDASApp uses lots of submodules, it is very easy for those submo
 
 3. Each PR will require at least one approval before a merge. It is preferred that GSL developers' PRs get at least one approval from EMC and EMC developers' PRs get at least one approval from GSL.
 
-4. For Every PR involving code/script changes, code manager should trigger automatic rrfs-tests on Hera/Jet/Hercules by adding `test_hera`, `test_jet`, and `test_hercules` labels to the given PR.
+4. Each PR involving build/code/script changes will need to pass CI tests on Hera/Jet/Hercules.   
+Code managers can trigger CI rrfs-tests on Hera/Jet/Hercules by adding `test_hera`, `test_jet`, and `test_hercules` labels to a given PR.    
+Developers are responsible for checking the results if CI tests fail.
 
-5. Developers are encouraged to run rrfs-tests starting from a fresh clone using the [rdas_build_test](https://github.com/rrfsx/rdas_build_test) tool:   
+5. Developers are encouraged to run rrfs-tests from a fresh clone using the [rdas_build_test](https://github.com/rrfsx/rdas_build_test) tool:   
 `git clone https://github.com/rrfsx/rdas_build_test.git`     
-You only need to clone rdas_build_test once.  
-
-Then enter rdas_build_test/ and run build_test.sh as follows: 
-`./build_test.sh guoqing-noaa hotfix rtrr`   
-The usage of build_test.sh is as follows: `./build_test.sh github_name branch_name account_name`   where guoqing-noaa is the github account name, hotfix is the branch name and rtrr is the slurm account to be used on Hera.
+You only need to clone `rdas_build_test` once. Instructions can be found [here](https://github.com/rrfsx/rdas_build_test/blob/main/README.md). 
