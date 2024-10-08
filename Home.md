@@ -20,3 +20,5 @@ Under development
 *[Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 *[Running BUFR2IODA Converter](https://docs.google.com/document/d/1PQqM_CmoNWpd8xtDx0nNVnOkxNFmJaGrk8CD-WunVjM/edit?pli=1)
+
+*[Running Python BUFR2IODA Converter](https://docs.google.com/document/d/1vnodMXo1WB6ViDgCYWZ_O9n0snotKozbdO30aU5G3wE/edit)
