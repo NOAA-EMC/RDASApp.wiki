@@ -47,8 +47,8 @@ source ../../ush/load_eva.sh
 ```  
 You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands to generate figures:   
 ```
-python mpasjedi_increment_singleob.py
-python mpasjedi_spread.py
+./mpasjedi_increment_singleob.py
+./python mpasjedi_spread.py
 ```  
 ## 4. Running the `atl12km` configuration 
 Follow the above step, but replace the following command:  
