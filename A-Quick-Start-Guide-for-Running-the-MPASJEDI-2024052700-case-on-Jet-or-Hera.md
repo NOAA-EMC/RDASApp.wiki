@@ -35,16 +35,15 @@ The first few lines of `run_jedi.sh` are as follows:
 If you don't know what a "reservation" is, just ignore it and don't need to make any changes.   
 
 ## 3. Make some plots
-Three Python plotting scripts are available in the experiment directory:  
+The following Python plotting scripts are available in the experiment directory:  
 ```
 mpasjedi_increment_singleob.py
-mpasjedi_increment_fulldom.py
 mpasjedi_spread.py
+# mpasjedi_increment_fulldom.py
 ```  
 First load the `EVA` python environment from the experiment directory as follows:
 ```
-module use ../../modulefiles
-module load EVA/hera  # or EVA/jet
+source ../../ush/load_eva.sh
 ```  
 You should be able to see the `(eva)` text at the beginning of your command lines now. Then you can run the following commands to generate figures:   
 ```
