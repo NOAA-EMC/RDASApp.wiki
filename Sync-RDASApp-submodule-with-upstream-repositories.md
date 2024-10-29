@@ -33,13 +33,16 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * [https://github.com/jcsda/ufo.git](https://github.com/jcsda/ufo.git) and [https://github.com/jcsda-internal/ufo.git](https://github.com/jcsda-internal/ufo.git)
 * Head of the develop branch
 
-### ioda-converters
+### iodaconv
 * [https://github.com/jcsda/ioda-converters.git](https://github.com/jcsda/ioda-converters.git) and [https://github.com/jcsda-internal/ioda-converters.git](https://github.com/jcsda-internal/ioda-converters.git)
 * Head of the develop branch
 
 ### crtm
-* [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git) and [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git)
+* [https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc](https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc) : crtm
+* [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git) 
 * Head of the develop branch
+
+### jedicmake
 
 ### gsibec
 * [https://github.com/geos-esm/GSIbec](https://github.com/geos-esm/GSIbec)
