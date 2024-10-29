@@ -12,7 +12,8 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * [https://github.com/JCSDA-internal/mpas-bundle](https://github.com/JCSDA-internal/mpas-bundle):
 [CMakeLists.txt](https://github.com/JCSDA-internal/mpas-bundle/blob/develop/CMakeLists.txt)
 
-## Basic JEDI repositories 
+<details>
+<summary> Basic JEDI repositories </summary> 
 ### oops
 * [https://github.com/jcsda/oops.git](https://github.com/jcsda/oops.git) and [https://github.com/jcsda-internal/oops.git](https://github.com/jcsda-internal/oops.git)
 * Head of the develop branch
@@ -50,7 +51,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 ### gsibec
 * [https://github.com/geos-esm/GSIbec](https://github.com/geos-esm/GSIbec)
 * TAG 1.2.1
-
+<details>
 
 ## MPAS interface 
 ### mpas
