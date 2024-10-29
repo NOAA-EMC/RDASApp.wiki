@@ -83,5 +83,11 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 # 2. steps to sync and test the RDASApp submodules
 
+## checkout and compile the RDASApp 
+
+## update submodules from upstream repositories
+
+## tests
+
 
 # 3. history of sync
