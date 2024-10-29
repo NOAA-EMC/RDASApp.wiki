@@ -57,12 +57,12 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 <details>
 <summary> MPAS interface </summary>
 
-### mpas
-* [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
-* TAG v8.2.1
-### mpas-jedi
-* [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
-* Head of the develop branch
+1. mpas
+ - [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
+  - TAG v8.2.1
+2. mpas-jedi
+ - [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
+  - Head of the develop branch
 
 </details>
 
