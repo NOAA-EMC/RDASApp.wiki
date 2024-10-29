@@ -12,6 +12,12 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * [https://github.com/JCSDA-internal/mpas-bundle](https://github.com/JCSDA-internal/mpas-bundle):
 [CMakeLists.txt](https://github.com/JCSDA-internal/mpas-bundle/blob/develop/CMakeLists.txt)
 
+* [https://github.com/NOAA-EMC/GDASApp/](https://github.com/NOAA-EMC/GDASApp/)
+
+### RDASApp upstream repositories:
+
+
+
 <details>
 <summary> Basic JEDI repositories </summary> 
 
