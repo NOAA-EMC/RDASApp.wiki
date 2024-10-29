@@ -38,11 +38,14 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * Head of the develop branch
 
 ### crtm
-* [https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc](https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc) : crtm
+* [https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc](https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc)
+* submodule crtm
 * [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git) 
 * Head of the develop branch
 
 ### jedicmake
+* [https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc](https://github.com/NOAA-EMC/GDASApp/tree/develop/sorc)
+* submodule jedicmake
 
 ### gsibec
 * [https://github.com/geos-esm/GSIbec](https://github.com/geos-esm/GSIbec)
