@@ -14,6 +14,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 
 <details>
 <summary> Basic JEDI repositories </summary> 
+
 ### oops
 * [https://github.com/jcsda/oops.git](https://github.com/jcsda/oops.git) and [https://github.com/jcsda-internal/oops.git](https://github.com/jcsda-internal/oops.git)
 * Head of the develop branch
