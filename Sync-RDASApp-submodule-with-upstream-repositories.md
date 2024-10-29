@@ -41,16 +41,34 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git) and [https://github.com/jcsda/CRTMv3.git](https://github.com/jcsda/CRTMv3.git)
 * Head of the develop branch
 
-### saber
-* []() and []()
-* Head of the develop branch
+### gsibec
+* [https://github.com/geos-esm/GSIbec](https://github.com/geos-esm/GSIbec)
+* TAG 1.2.1
+
 
 ## MPAS interface 
-* []() and []()
+###mpas
+* [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
+* TAG v8.2.1
+###mpas-jedi
+* [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
 * Head of the develop branch
 
 ## FV3 interface
-* []() and []()
+###fv3
+* [https://github.com/jcsda/GFDL_atmos_cubed_sphere.git](https://github.com/jcsda/GFDL_atmos_cubed_sphere.git) 
+* release-stable
+
+###femps
+* [https://github.com/jcsda/femps.git](https://github.com/jcsda/femps.git) and [https://github.com/jcsda-internal/femps.git](https://github.com/jcsda-internal/femps.git)
+* Head of the develop branch
+
+###fv3-jedi-lm
+* [https://github.com/jcsda/fv3-jedi-linearmodel.git](https://github.com/jcsda/fv3-jedi-linearmodel.git) and [https://github.com/jcsda-internal/fv3-jedi-linearmodel.git](https://github.com/jcsda-internal/fv3-jedi-linearmodel.git)
+* Head of the develop branch
+
+###fv3-jedi
+* [https://github.com/jcsda/fv3-jedi.git](https://github.com/jcsda/fv3-jedi.git) and [https://github.com/jcsda-internal/fv3-jedi.git](https://github.com/jcsda-internal/fv3-jedi.git)
 * Head of the develop branch
 
 
