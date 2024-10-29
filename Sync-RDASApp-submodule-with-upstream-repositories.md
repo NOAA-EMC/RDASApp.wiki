@@ -51,7 +51,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 ### gsibec
 * [https://github.com/geos-esm/GSIbec](https://github.com/geos-esm/GSIbec)
 * TAG 1.2.1
-<details>
+</details>
 
 ## MPAS interface 
 ### mpas
