@@ -54,7 +54,8 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * TAG 1.2.1
 </details>
 
-## MPAS interface 
+<details>
+<summary> MPAS interface </summary>
 ### mpas
 * [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
 * TAG v8.2.1
@@ -62,7 +63,10 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 * [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
 * Head of the develop branch
 
-## FV3 interface
+</details>
+
+<details>
+<summary> FV3 interface </summary>
 ### fv3
 * [https://github.com/jcsda/GFDL_atmos_cubed_sphere.git](https://github.com/jcsda/GFDL_atmos_cubed_sphere.git) 
 * release-stable
@@ -78,6 +82,8 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 ### fv3-jedi
 * [https://github.com/jcsda/fv3-jedi.git](https://github.com/jcsda/fv3-jedi.git) and [https://github.com/jcsda-internal/fv3-jedi.git](https://github.com/jcsda-internal/fv3-jedi.git)
 * Head of the develop branch
+
+</details>
 
 # 2. steps to sync and test the RDASApp submodules
 
