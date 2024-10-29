@@ -47,31 +47,29 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 
 
 ## MPAS interface 
-###mpas
+### mpas
 * [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
 * TAG v8.2.1
-###mpas-jedi
+### mpas-jedi
 * [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
 * Head of the develop branch
 
 ## FV3 interface
-###fv3
+### fv3
 * [https://github.com/jcsda/GFDL_atmos_cubed_sphere.git](https://github.com/jcsda/GFDL_atmos_cubed_sphere.git) 
 * release-stable
 
-###femps
+### femps
 * [https://github.com/jcsda/femps.git](https://github.com/jcsda/femps.git) and [https://github.com/jcsda-internal/femps.git](https://github.com/jcsda-internal/femps.git)
 * Head of the develop branch
 
-###fv3-jedi-lm
+### fv3-jedi-lm
 * [https://github.com/jcsda/fv3-jedi-linearmodel.git](https://github.com/jcsda/fv3-jedi-linearmodel.git) and [https://github.com/jcsda-internal/fv3-jedi-linearmodel.git](https://github.com/jcsda-internal/fv3-jedi-linearmodel.git)
 * Head of the develop branch
 
-###fv3-jedi
+### fv3-jedi
 * [https://github.com/jcsda/fv3-jedi.git](https://github.com/jcsda/fv3-jedi.git) and [https://github.com/jcsda-internal/fv3-jedi.git](https://github.com/jcsda-internal/fv3-jedi.git)
 * Head of the develop branch
-
-
 
 # 2. steps to sync and test the RDASApp submodules
 
