@@ -56,6 +56,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 
 <details>
 <summary> MPAS interface </summary>
+
 ### mpas
 * [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
 * TAG v8.2.1
@@ -67,6 +68,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 
 <details>
 <summary> FV3 interface </summary>
+
 ### fv3
 * [https://github.com/jcsda/GFDL_atmos_cubed_sphere.git](https://github.com/jcsda/GFDL_atmos_cubed_sphere.git) 
 * release-stable
