@@ -16,7 +16,7 @@ Check the `CMakeLists.txt` of the following bundles for tracing upstream reposit
 
 ### RDASApp upstream repositories:
 
-
+Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly follow repositories in JCSDA space. If certain functions we need only in JSCDA-intenal repositories, we will follow JSCDA-intenal.
 
 <details>
 <summary> Basic JEDI repositories </summary> 
