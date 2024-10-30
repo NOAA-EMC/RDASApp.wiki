@@ -84,6 +84,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 # 2. steps to sync and test the RDASApp submodules
 
 ## checkout and compile the RDASApp 
+ Please follow [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
 ## update submodules from upstream repositories
 
