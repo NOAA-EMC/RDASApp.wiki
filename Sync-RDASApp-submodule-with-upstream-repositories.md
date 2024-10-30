@@ -104,6 +104,8 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 `    ctest -j8`
 
+We should get "100% tests passed, 0 tests failed". 
+
   * **mpas-jedi**
 
 `    cd build/mpas-jedi`
@@ -111,6 +113,24 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 `    ctest`
 
 Note: Be sure to use ctest instead of ctest -j8 as the mpas-jedi testing dependencies may not be set up.
+
+The five tasks might fail due to the CRTM version:
+
+37 - test_mpasjedi_3denvar_amsua_allsky (Failed)
+
+38 - test_mpasjedi_3denvar_amsua_bc (Failed)
+
+43 - test_mpasjedi_4denvar_VarBC (Failed)
+
+44 - test_mpasjedi_4denvar_VarBC_nonpar (Failed)
+
+54 - test_mpasjedi_lgetkf_height_vloc (Failed)
+
+And the following two tasks might fail either, one possible reason is that RDASApp rejects one more Radiosonde wind obs than the clean mpas-bundle.
+
+40 - test_mpasjedi_3dfgat (Failed)
+
+47 - test_mpasjedi_4dfgat (Failed)
 
   * **fv3-jedi**
 
