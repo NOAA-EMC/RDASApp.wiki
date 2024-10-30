@@ -160,7 +160,7 @@ The following tests might fail:
 
 125 - fv3jedi_test_tier1_eda_3dvar_control_pert (Failed)
 
-Since the goal of PR194 was to match mpasjedi-v3.0.1, the fv3 parts was unchanged. Further update on fv3 parts need to check these tests.
+Since the goal of PR194 was to match mpasjedi-v3.0.1, the fv3 parts were unchanged. Further update on fv3 parts need to check these tests.
 
   *  **all jedi tests**
 
@@ -168,7 +168,7 @@ Since the goal of PR194 was to match mpasjedi-v3.0.1, the fv3 parts was unchange
 
 `    ctest -j8`
 
-Did not check all of them in PR194, we will decide whether we will include them in future PRs. 
+Did not check all of them in PR194, will decide whether to include them in future PRs. 
 
 ## Test the MPASJEDI 2024052700 case 
  Please follow [A Quick Start Guide for Running the MPASJEDI 2024052700 case on Jet or Hera](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
