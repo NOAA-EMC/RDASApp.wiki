@@ -28,7 +28,7 @@ Under development
 
 ### RDASApp system updates
 
-* [Sync submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Sync-RDASApp-submodule-with-upstream-repositories)
+* [Sync RDASApp submodule with upstream repositories](https://github.com/NOAA-EMC/RDASApp/wiki/Sync-RDASApp-submodule-with-upstream-repositories)
 
 * [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
