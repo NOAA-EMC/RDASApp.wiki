@@ -114,7 +114,7 @@ We should get "100% tests passed, 0 tests failed".
 
 Note: Be sure to use ctest instead of ctest -j8 as the mpas-jedi testing dependencies may not be set up.
 
-The five tasks might fail due to the CRTM version:
+The five tests might fail due to the CRTM version:
 
 37 - test_mpasjedi_3denvar_amsua_allsky (Failed)
 
@@ -126,7 +126,7 @@ The five tasks might fail due to the CRTM version:
 
 54 - test_mpasjedi_lgetkf_height_vloc (Failed)
 
-And the following two tasks might fail either, one possible reason is that RDASApp rejects one more Radiosonde wind obs than the clean mpas-bundle.
+And the following two tests might fail either, one possible reason is that RDASApp rejects one more Radiosonde wind obs than the clean mpas-bundle.
 
 40 - test_mpasjedi_3dfgat (Failed)
 
@@ -138,11 +138,37 @@ And the following two tasks might fail either, one possible reason is that RDASA
 
 `    ctest -j8`
 
+The following tests might fail:
+
+70 - fv3jedi_test_tier1_hofx_nomodel_abi_radii (Failed)
+
+88 - fv3jedi_test_tier1_hyb-3dvar (Failed)
+
+91 - fv3jedi_test_tier1_3dvar_lam_cmaq (Failed)
+
+96 - fv3jedi_test_tier1_hyb-fgat_fv3lm (Failed)
+
+98 - fv3jedi_test_tier1_4denvar (Failed)
+
+99 - fv3jedi_test_tier1_4denvar_seq (Failed)
+
+109 - fv3jedi_test_tier1_diffstates_gfs (Failed)
+
+111 - fv3jedi_test_tier1_diffstates_lam_cmaq (Failed)
+
+112 - fv3jedi_test_tier1_addincrement_gfs (Failed)
+
+125 - fv3jedi_test_tier1_eda_3dvar_control_pert (Failed)
+
+Since the goal of PR194 was to match mpasjedi-v3.0.1, the fv3 parts was unchanged. Further update on fv3 parts need to check these tests.
+
   *  **all jedi tests**
 
 `    cd build`
 
 `    ctest -j8`
+
+Did not check all of them in PR194, we will decide whether we will include them in future PRs. 
 
 ## Test the MPASJEDI 2024052700 case 
  Please follow [A Quick Start Guide for Running the MPASJEDI 2024052700 case on Jet or Hera](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
