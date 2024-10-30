@@ -7,7 +7,9 @@ Under development
 
 * [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
-### More tests and evaluations
+### More tests and evaluations: 
+<details> 
+<summary> check all </summary>
 * [A Quick Start Guide for Running the MPASJEDI 2024052700 case](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
 
 * [Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)
@@ -19,6 +21,7 @@ Under development
 * [Running FV3‐JEDI Hofx Validation](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-Hofx-Validation)
 
 * [Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
+</details> 
 
 ### Observation data process
 
