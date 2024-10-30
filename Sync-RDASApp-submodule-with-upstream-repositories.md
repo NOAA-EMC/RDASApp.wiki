@@ -87,7 +87,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 ## update submodules from upstream repositories
 
-## tests
+## tests on Hera, Jet, Orion
 
 
 # 3. history of sync
