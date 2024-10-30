@@ -92,7 +92,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 # 3. history of sync
 
-* [spreedsheet](https://docs.google.com/spreadsheets/d/1UynrRzUaELiEz5lCWtTYr7hfTBll44SYaX68kUJwHak/edit?usp=sharing)
+* [current RDAS Components commit list](https://docs.google.com/spreadsheets/d/1UynrRzUaELiEz5lCWtTYr7hfTBll44SYaX68kUJwHak/edit?usp=sharing)
 
 * Oct 22, 2024:
 PR [#194](https://github.com/NOAA-EMC/RDASApp/pull/194):  update RDASApp submodules to match mpasjedi-v3.0.1
