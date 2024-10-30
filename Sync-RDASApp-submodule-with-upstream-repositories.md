@@ -90,7 +90,27 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
  Please follow [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 ## tests on Hera, Jet, Orion
-  rrfs-test
+  The ctests are under build directory. Before running the ctests, the following two steps should be done, 
+  source ush/load_rdas.sh
+  export SLURM_ACCOUNT=$account
+  where $account is your valid slurm resource account (e.g., fv3-cam, da-cpu, wrfruc, rtrr, nrtrr, etc.).
+  
+  * rrfs-test
+    cd build/rrfs-test
+    ctest -j8
+
+  * mpas-jedi
+    cd build/rrfs-test
+    ctest
+    Note: Be sure to use ctest instead of ctest -j8 as the mpasjedi testing dependencies may not be set up.
+
+  * fv3-jedi
+    cd build/fv3-jed
+    ctest -j8
+
+  *  all jedi tests
+    cd build
+    ctest -j8
 
 # 3. history of sync
 
