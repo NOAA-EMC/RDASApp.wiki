@@ -9,7 +9,7 @@ Under development
 
 ### More tests and evaluations: 
 <details> 
-<summary> check all </summary>
+<summary> view all pages</summary>
 
 * [A Quick Start Guide for Running the MPASJEDI 2024052700 case](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
 
