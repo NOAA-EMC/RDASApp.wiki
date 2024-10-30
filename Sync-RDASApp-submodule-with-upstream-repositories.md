@@ -90,7 +90,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
  Please follow [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 ## tests on Hera, Jet, Orion
-
+  rrfs-test
 
 # 3. history of sync
 
