@@ -20,7 +20,7 @@ Under development
 
 * [Hofx and ObError Validation Demo](https://docs.google.com/document/d/17jCHRu6B7yYsffQQta2TAr__kWMRtRnY12ILjSkPq-Q/edit#heading=h.ia5zydzbmy85)
 
-### data process
+### observation data process
 
 * [Running BUFR2IODA Converter](https://docs.google.com/document/d/1PQqM_CmoNWpd8xtDx0nNVnOkxNFmJaGrk8CD-WunVjM/edit?pli=1)
 
@@ -28,7 +28,7 @@ Under development
 
 ### RDASApp system updates
 
-
+* [sync submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Sync-RDASApp-submodule-with-upstream-repositories)
 * [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 * [RDASApp code management policy](https://github.com/NOAA-EMC/RDASApp/wiki/RDASApp-code-management-policy)
