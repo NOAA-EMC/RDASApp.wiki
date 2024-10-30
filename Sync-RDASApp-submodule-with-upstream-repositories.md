@@ -87,6 +87,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
  Please follow [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
 ## update submodules from upstream repositories
+ Please follow [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
 ## tests on Hera, Jet, Orion
 
