@@ -117,9 +117,13 @@ Note: Be sure to use ctest instead of ctest -j8 as the mpas-jedi testing depende
 The five tests might fail due to the CRTM version:
 
 `37 - test_mpasjedi_3denvar_amsua_allsky (Failed)`
+
 `38 - test_mpasjedi_3denvar_amsua_bc (Failed)`
+
 `43 - test_mpasjedi_4denvar_VarBC (Failed)`
+
 `44 - test_mpasjedi_4denvar_VarBC_nonpar (Failed)`
+
 `54 - test_mpasjedi_lgetkf_height_vloc (Failed)`
 
 And the following two tests might fail either, one possible reason is that RDASApp rejects one more Radiosonde wind obs than the clean mpas-bundle.
