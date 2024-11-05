@@ -100,7 +100,7 @@ export SLURM_ACCOUNT=$account
 
 where `$account` is your valid slurm resource account (e.g., fv3-cam, da-cpu, wrfruc, rtrr, nrtrr, etc.).
   
-  * **rrfs-test**
+###   **rrfs-test**
 
 ```
 cd build/rrfs-test
@@ -109,7 +109,7 @@ ctest -j8
 
 We should get "100% tests passed, 0 tests failed". If a test fails due to a `ReferenceMismatchError`, then the test reference data for the ctests might need to be udpated. Please navigate to `build/rrfs-test/rundir-${TESTNAME}` and locate a file called `rrfs-${DYCORE}-${TESTTYPE}.out`. You can replace the corresponding `.ref` file in `rrfs-test/testoutput` with this file and rerun the ctests. Please commit the new `.ref` file with your PR. 
 
-  * **mpas-jedi**
+###   **mpas-jedi**
 
 ```
 cd build/mpas-jedi
@@ -135,7 +135,7 @@ The following two tests might might also fail due to RDASApp rejecting one more 
 47 - test_mpasjedi_4dfgat (Failed)
 ```
 
-  * **fv3-jedi**
+###   **fv3-jedi**
 
 ```
 cd build/fv3-jedi
@@ -157,7 +157,7 @@ The following tests might fail:
 125 - fv3jedi_test_tier1_eda_3dvar_control_pert (Failed)
 ```
   
-  * **ufo**
+###   **ufo**
 
 ```
 cd build/ufo
@@ -173,7 +173,7 @@ The following tests might fail:
 497 - ufo_test_tier1_test_ufo_variabletransforms_shumidity (Failed)
 ```
 
-  *  **All jedi tests**
+###   **All JEDI tests**
 
 Note that it is typically not necessary to run all ctests included in RDASApp (there are ~2000 total tests). But if you would like to verify, then you can follow the below steps: 
 
