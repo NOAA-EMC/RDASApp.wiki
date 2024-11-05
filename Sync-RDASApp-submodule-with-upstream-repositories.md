@@ -206,6 +206,7 @@ If you notice many failures of `ufo`, `fv3-jedi`, or `mpas-jedi` ctests, then th
 Repository list: 
 ```
 https://github.com/JCSDA-internal/ufo-data
+https://github.com/JCSDA-internal/ioda-data
 https://github.com/JCSDA-internal/mpas-jedi-data
 https://github.com/JCSDA-internal/fv3-jedi-data
 ```
