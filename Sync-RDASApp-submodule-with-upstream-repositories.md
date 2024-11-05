@@ -98,7 +98,7 @@ cd RDASApp
 git submodule update --init --remote
 ```
 
-Note: if using the `git submodule update` option, then please do not commit any changes made to `. gitmodules`. 
+Note: if using the `git submodule update` option, then please do not commit any changes made to `.gitmodules`. 
 
 Each subdirectory that is updated should then be committed following the wiki article linked above. 
 
