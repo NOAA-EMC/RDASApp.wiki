@@ -83,15 +83,30 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 # 2. Steps to sync and test the RDASApp submodules
 
-## Checkout and compile the RDASApp 
- Please follow [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
+## 2a. Checkout the RDASApp 
 
-## Update submodules from upstream repositories
- Please follow [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
+`git clone --recurse-submodules https://github.com/NOAA-EMC/RDASApp.git`
 
-## Tests on Hera, Jet, Orion
+## 2b. Update submodules from upstream repositories
 
-When updating the RDASApp submodules, we should run ctests for the major submodules to ensure that everything works as expected. At the moment, it is sufficient to run ctests for `rrfs-test`, `ufo`, `mpas-jedi`, and `fv3-jedi`. The ctests are located under the build directory. Before running a ctest, the following two steps should be done, 
+ Instructions for updating individual submodules can be found on the Wiki page: [working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
+
+The submodules in RDASApp can also be bulk updated with a single command. First, edit `.gitmodules` and comment out any submodules that you do not want to update (such as the tagged versions of `MPAS`, `gsibec`, or `CRTM`. Then, you can run the following command from the base directory in RDASApp: 
+
+```
+cd RDASApp
+git submodule update --init --remote
+```
+
+Each subdirectory that is updated should then be committed following the wiki article linked above. 
+
+## 2c. Build RDASApp 
+
+`./build.sh`
+
+## 2d. Run ctests on Hera, Jet, Orion
+
+After updating the RDASApp submodules, we should run ctests for the major submodules to ensure that everything works as expected. At the moment, it is sufficient to run ctests for `rrfs-test`, `ufo`, `mpas-jedi`, and `fv3-jedi`. The ctests are located under the build directory. Before running a ctest, the following two steps should be done, 
 
 ```
 source ush/load_rdas.sh
@@ -182,12 +197,25 @@ cd build
 ctest -j8
 ```
 
+## 2e. Update the staged data for submodules (if necessary)
 
-## Test the MPASJEDI 2024052700 case 
- Please follow [A Quick Start Guide for Running the MPASJEDI 2024052700 case on Jet or Hera](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
+If you notice many failures of `ufo`, `fv3-jedi`, or `mpas-jedi` ctests, then this might indicate that their respective data directories need to be updated. Please note that these repositories are only accessible under the `JCSDA-internal` group on GitHub. If you do not have access to these repositories, then please contact another member of the syncing team. 
+
+Repository list: 
+```
+https://github.com/JCSDA-internal/ufo-data
+https://github.com/JCSDA-internal/mpas-jedi-data
+https://github.com/JCSDA-internal/fv3-jedi-data
+```
+
+These data are currently staged on each of the supported RDASApp machines. If you need to update them, please contact a member of the fix management team to stage the updated directories on $RDAS_DATA. You will also need to update the links to the new data in your PR. These links are contained under `fix/jcsda`. 
+
+## 2f. Create PR to update submodules 
+
+Once the above steps are done, please create a PR documenting the updated hashes for each submodule and the status of the ctests. See examples in [#194](https://github.com/NOAA-EMC/RDASApp/pull/194) or [#217](https://github.com/NOAA-EMC/RDASApp/pull/217). 
 
 
-# 3. history of sync
+# 3. History of sync
 
 * [RDAS Components commit list since the last sync](https://docs.google.com/spreadsheets/d/1UynrRzUaELiEz5lCWtTYr7hfTBll44SYaX68kUJwHak/edit?usp=sharing)
 
