@@ -1,8 +1,8 @@
 This document provides guidance of syncing RDASApp submodules under sorc directory with upstream repositories.
 Team who takes on this task includes: Junjun, Haidao, Hongli, Janet, Donnie, Sam, Guoqing, Shun, Ming. 
 
-# 1. upstream repositories
-Check the `CMakeLists.txt` of the following bundles for tracing upstream repositories:
+# 1. Upstream repositories
+Check the `CMakeLists.txt` of the following bundles for tracing upstream repositories. A list of all upstream repositories can also be found in `.gitmodules`. 
 * [https://github.com/JCSDA/jedi-bundle](https://github.com/JCSDA/jedi-bundle):
 [CMakeLists.txt](https://github.com/JCSDA/jedi-bundle/blob/develop/CMakeLists.txt)
 
@@ -81,94 +81,107 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
       - Head of the develop branch
 </details>
 
-# 2. steps to sync and test the RDASApp submodules
+# 2. Steps to sync and test the RDASApp submodules
 
-## checkout and compile the RDASApp 
+## Checkout and compile the RDASApp 
  Please follow [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
-## update submodules from upstream repositories
+## Update submodules from upstream repositories
  Please follow [Working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
-## tests on Hera, Jet, Orion
-  The ctests are under build directory. Before running a ctest, the following two steps should be done, 
+## Tests on Hera, Jet, Orion
 
-  `source ush/load_rdas.sh`
+When updating the RDASApp submodules, we should run ctests for the major submodules to ensure that everything works as expected. At the moment, it is sufficient to run ctests for `rrfs-test`, `ufo`, `mpas-jedi`, and `fv3-jedi`. The ctests are located under the build directory. Before running a ctest, the following two steps should be done, 
 
-   `export SLURM_ACCOUNT=$account`
+```
+source ush/load_rdas.sh
+export SLURM_ACCOUNT=$account
+```
 
-  where $account is your valid slurm resource account (e.g., fv3-cam, da-cpu, wrfruc, rtrr, nrtrr, etc.).
+where `$account` is your valid slurm resource account (e.g., fv3-cam, da-cpu, wrfruc, rtrr, nrtrr, etc.).
   
   * **rrfs-test**
 
-`    cd build/rrfs-test`
+```
+cd build/rrfs-test
+ctest -j8
+```
 
-`    ctest -j8`
-
-We should get "100% tests passed, 0 tests failed". 
+We should get "100% tests passed, 0 tests failed". If a test fails due to a `ReferenceMismatchError`, then the test reference data for the ctests might need to be udpated. Please navigate to `build/rrfs-test/rundir-${TESTNAME}` and locate a file called `rrfs-${DYCORE}-${TESTTYPE}.out`. You can replace the corresponding `.ref` file in `rrfs-test/testoutput` with this file and rerun the ctests. Please commit the new `.ref` file with your PR. 
 
   * **mpas-jedi**
 
-`    cd build/mpas-jedi`
+```
+cd build/mpas-jedi
+ctest
+```
 
-`    ctest`
-
-Note: Be sure to use ctest instead of ctest -j8 as the mpas-jedi testing dependencies may not be set up.
+Note: Be sure to use `ctest` instead of `ctest -jN` as the mpas-jedi testing dependencies may not be set up.
 
 The five tests might fail due to the CRTM version:
 
-`37 - test_mpasjedi_3denvar_amsua_allsky (Failed)`
+```
+37 - test_mpasjedi_3denvar_amsua_allsky (Failed)
+38 - test_mpasjedi_3denvar_amsua_bc (Failed)
+43 - test_mpasjedi_4denvar_VarBC (Failed)
+44 - test_mpasjedi_4denvar_VarBC_nonpar (Failed)
+54 - test_mpasjedi_lgetkf_height_vloc (Failed)
+```
 
-`38 - test_mpasjedi_3denvar_amsua_bc (Failed)`
+The following two tests might might also fail due to RDASApp rejecting one more radiosonde wind observation than the clean mpas-bundle. 
 
-`43 - test_mpasjedi_4denvar_VarBC (Failed)`
-
-`44 - test_mpasjedi_4denvar_VarBC_nonpar (Failed)`
-
-`54 - test_mpasjedi_lgetkf_height_vloc (Failed)`
-
-And the following two tests might fail either, one possible reason is that RDASApp rejects one more Radiosonde wind obs than the clean mpas-bundle.
-
+```
 40 - test_mpasjedi_3dfgat (Failed)
-
 47 - test_mpasjedi_4dfgat (Failed)
+```
 
   * **fv3-jedi**
 
-`    cd build/fv3-jedi`
-
-`    ctest -j8`
+```
+cd build/fv3-jedi
+ctest -j8
+```
 
 The following tests might fail:
 
+```
 70 - fv3jedi_test_tier1_hofx_nomodel_abi_radii (Failed)
-
 88 - fv3jedi_test_tier1_hyb-3dvar (Failed)
-
 91 - fv3jedi_test_tier1_3dvar_lam_cmaq (Failed)
-
 96 - fv3jedi_test_tier1_hyb-fgat_fv3lm (Failed)
-
 98 - fv3jedi_test_tier1_4denvar (Failed)
-
 99 - fv3jedi_test_tier1_4denvar_seq (Failed)
-
 109 - fv3jedi_test_tier1_diffstates_gfs (Failed)
-
 111 - fv3jedi_test_tier1_diffstates_lam_cmaq (Failed)
-
 112 - fv3jedi_test_tier1_addincrement_gfs (Failed)
-
 125 - fv3jedi_test_tier1_eda_3dvar_control_pert (Failed)
+```
+  
+  * **ufo**
 
-Since the goal of PR194 was to match mpasjedi-v3.0.1, the fv3 parts were unchanged. Further update on fv3 parts need to check these tests.
+```
+cd build/ufo
+ctest
+```
 
-  *  **all jedi tests**
+The following tests might fail:
 
-`    cd build`
+```
+146 - ufo_test_tier1_test_ufo_qc_variableassignment (Failed)
+166 - ufo_test_tier1_test_ufo_tropics_qc_filters (Failed)
+494 - ufo_test_tier1_test_ufo_variabletransforms_rhumidity (Failed)
+497 - ufo_test_tier1_test_ufo_variabletransforms_shumidity (Failed)
+```
 
-`    ctest -j8`
+  *  **All jedi tests**
 
-Did not check all of them in PR194, will decide whether to include them in future PRs. 
+Note that it is typically not necessary to run all ctests included in RDASApp (there are ~2000 total tests). But if you would like to verify, then you can follow the below steps: 
+
+```
+cd build
+ctest -j8
+```
+
 
 ## Test the MPASJEDI 2024052700 case 
  Please follow [A Quick Start Guide for Running the MPASJEDI 2024052700 case on Jet or Hera](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
