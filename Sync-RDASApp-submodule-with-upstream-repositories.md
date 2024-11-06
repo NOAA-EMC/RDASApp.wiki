@@ -91,7 +91,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
  Instructions for updating individual submodules can be found on the Wiki page: [working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
-The submodules in RDASApp can also be bulk updated with a single command. First, edit `.gitmodules` and comment out any submodules that you do not want to update (such as the tagged versions of `MPAS`, `gsibec`, or `CRTM`. Then, you can run the following command from the base directory in RDASApp: 
+The submodules in RDASApp can also be bulk updated with a single command. First, edit `.gitmodules` and comment out any submodules that you do not want to update (such as the tagged versions of `MPAS`, `gsibec`, or `CRTM`). Then, you can run the following command from the base directory in RDASApp: 
 
 ```
 cd RDASApp
