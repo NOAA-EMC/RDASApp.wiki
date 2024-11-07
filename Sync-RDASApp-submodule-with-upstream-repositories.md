@@ -220,5 +220,7 @@ Once the above steps are done, please create a PR documenting the updated hashes
 
 * [RDAS Components commit list since the last sync](https://docs.google.com/spreadsheets/d/1UynrRzUaELiEz5lCWtTYr7hfTBll44SYaX68kUJwHak/edit?usp=sharing)
 
-* Oct 22, 2024:
-PR [#194](https://github.com/NOAA-EMC/RDASApp/pull/194):  update RDASApp submodules to match mpasjedi-v3.0.1
+* Oct. 22, 2024:
+PR [#194](https://github.com/NOAA-EMC/RDASApp/pull/194): Update RDASApp submodules to match mpasjedi-v3.0.1
+* Nov. 7, 2024
+PR [#217](https://github.com/NOAA-EMC/RDASApp/pull/217): Sync RDASApp submodules with upstream repositories 
