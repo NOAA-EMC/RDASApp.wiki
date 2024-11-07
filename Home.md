@@ -8,8 +8,6 @@ Under development
 * [Clone, Build and CTest RDASapp](https://github.com/NOAA-EMC/RDASApp/blob/develop/docs/build_and_test.md)
 
 ### More tests and evaluations: 
-<details> 
-<summary> view all pages</summary>
 
 * [A Quick Start Guide for Running the MPASJEDI 2024052700 case](https://github.com/NOAA-EMC/RDASApp/wiki/A-Quick-Start-Guide-for-Running-the-MPASJEDI-2024052700-case-on-Jet-or-Hera)
 
