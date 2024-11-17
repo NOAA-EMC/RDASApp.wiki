@@ -147,5 +147,77 @@ The above setting will output the ensemble member analyses to the main run direc
 
 Furthermore, the `mpasjedi_increment_singleob.py` and `mpasjedi_increment_fulldom.py` python scripts also have options to plot increments between the analysis and ensemble mean background (instead of between the analysis and background control member). To plot these increments for LETKF/GETKF, you must open these scripts and then uncomment the lines that say `FOR LETKF` on them. 
 
+## 9. Running Hybrid 
+
+By default, the `run_jedi.sh` script runs EnVar using the input file `rrfs_mpasjedi_2024052700_Ens3Dvar.yaml`. We can run hybrid using the YAML file for this MPAS-JEDI test case: 
+
+```
+rrfs_mpasjedi_2024052700_Hybrid.yaml
+```
+
+Hybrid run can be run in the same experiment directory configured by `link_mpasjedi_expr.sh`. To change from running EnVar to hybrid, you will need to edit `run_jedi.sh` script to select the `inputfile` corresponding to hybrid YAML file. 
+
+Then simply submit the job using: 
+
+```
+sbatch run_jedi.sh
+```
+
+If successful, two files will be created in the run directory including `adpupa_hofx.nc4` and `ana.2024-05-27_00.00.00.nc`. 
+
+The current yaml configurations also outputs the analysis increment file `mpas.inc.2024-05-27_00.00.00.nc` when you set the following line in the yaml: 
+
+```
+final:
+  diagnostics:
+    departures: oman
+  increment: 
+    geometry:
+      nml_file: "./namelist.atmosphere"
+      streams_file: "./streams.atmosphere"
+      deallocate non-da fields: true
+    output:
+      state component:
+        filename: "mpas.inc.$Y-$M-$D_$h.$m.$s.nc"
+        stream name: control
+```
+
+The hybrid needs to read B_Matrix information and also the ensemble information. The B_Matrix information (these files will be added to RDASApp in a future PR) is defined in:
+
+```
+_B_nicas : &BNicas         data/B_Matrix/nicas
+_B_stddev : &BStddev       data/B_Matrix/stddev/conus12km.mpas.stddev.nc
+_B_vbal : &BVbal           data/B_Matrix/vbal 
+```
+
+and background error part now has two components:
+
+```
+  background error:
+    covariance model: hybrid
+    components:
+    - covariance:
+        covariance model: SABER
+        
+        ...
+
+      weight:
+        value: 0.15
+    - covariance:
+        covariance model: ensemble
+        
+        ...
+
+      weight:
+        value: 0.85 
+```
+
+The two weight values can be adjusted to reflect the contribution of the Static B matrix and ensemble flow dependent information. We can also set one is 1.0 and the other is 0.0 to make it a pure 3DVar or pure 3DEnVar experiment. 
+
+Right now the static B Matrix files and the YAML file have not been added to RDASApp yet, you can refer to the following work directory on Hera for details.
+
+/scratch1/BMC/wrfruc/jjhu/rrfsv2/RDASApp_PRs/Hybrid/RDASApp/expr/mpas_2024052700
+
+The 3dvar, 3denvar and hybrid are the pure 3DVAR, pure 3DEnVar and Hybrid runs. You can also use the python script plot_mpasjedi_increment.py to plot increment for air temperature, U and V at a specific level. 
 
 *If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov or Samuel.Degelia@noaa.gov. 
