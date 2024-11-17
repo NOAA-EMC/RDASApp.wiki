@@ -218,6 +218,6 @@ Right now the static B Matrix files and the YAML file have not been added to RDA
 
 /scratch1/BMC/wrfruc/jjhu/rrfsv2/RDASApp_PRs/Hybrid/RDASApp/expr/mpas_2024052700
 
-The 3dvar, 3denvar and hybrid are the pure 3DVAR, pure 3DEnVar and Hybrid runs. You can also use the python script plot_mpasjedi_increment.py to plot increment for air temperature, U and V at a specific level. 
+The 3dvar, 3denvar and hybrid subdirectory are the pure 3DVAR, pure 3DEnVar and Hybrid runs. You can also use the python script plot_mpasjedi_increment.py to plot increment for air temperature, U and V at a specific level. 
 
 *If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov or Samuel.Degelia@noaa.gov. 
