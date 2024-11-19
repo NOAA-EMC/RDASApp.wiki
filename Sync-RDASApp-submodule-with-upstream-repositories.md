@@ -106,7 +106,7 @@ Each subdirectory that is updated should then be committed following the wiki ar
 
 ## 2d. Run ctests on Hera, Jet, Orion
 
-After updating the RDASApp submodules, we should run ctests for the major submodules to ensure that everything works as expected. At the moment, it is sufficient to run ctests for `rrfs-test`, `ufo`, `mpas-jedi`, and `fv3-jedi`. The ctests are located under the build directory. Before running a ctest, the following two steps should be done, 
+After updating the RDASApp submodules, it is necessary to run ctests for the major submodules to ensure that everything works as expected. For this process, running ctests on just one machine (e.g., Hera, Jet, or Orion) is sufficient. At the moment, it is sufficient to run ctests for `rrfs-test`, `ufo`, `mpas-jedi`, and `fv3-jedi`. The ctests are located under the build directory. Before running a ctest, the following two steps should be done, 
 
 ```
 source ush/load_rdas.sh
@@ -209,7 +209,24 @@ https://github.com/JCSDA-internal/mpas-jedi-data
 https://github.com/JCSDA-internal/fv3-jedi-data
 ```
 
-These data are currently staged on each of the supported RDASApp machines. If you need to update them, please contact a member of the fix management team to stage the updated directories on $RDAS_DATA. You will also need to update the links to the new data in your PR. These links are contained under `fix/jcsda`. 
+These data are currently staged on each of the supported RDASApp machines. If you need to update them, please contact a member of the fix management team to stage the updated directories on $RDAS_DATA. You will also need to update the links to the new data in your PR. These links are contained under `fix/jcsda`.
+
+This is a list of staged data locations for each machine:
+Hera: `/scratch1/NCEPDEV/fv3-cam/RDAS_DATA`
+Jet: `/lfs5/BMC/nrtrr/RDAS_DATA`
+Orion/Hercules: `/work/noaa/zrtrr/RDAS_DATA`
+
+To update the data:
+1. Clone a copy of the `ctest-data` repo from the list above (e.g., `ufo-data`, `ioda-data`, etc.)
+2. Stage it into the corresponding directory on each machine under `fix/jcsda` with a unique name (e.g., `ufo-data_fffd9fa_20241111` where the commit hash and date identify the data).
+
+Then run the following commands (using `ufo-data_fffd9fa_20241111` as an example; change the commit hash and date identifiers for your case):
+```
+cd RDASApp/fix/jcsda
+ln -sf ../.agent/jcsda/ufo-data_fffd9fa_20241111 ufo-data
+git add ufo-data
+git commit -m "Update data link for ufo-data"
+```
 
 ## 2f. Create PR to update submodules 
 
