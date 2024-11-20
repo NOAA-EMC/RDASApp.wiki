@@ -241,3 +241,5 @@ Once the above steps are done, please create a PR documenting the updated hashes
 PR [#194](https://github.com/NOAA-EMC/RDASApp/pull/194): Update RDASApp submodules to match mpasjedi-v3.0.1
 * Nov. 7, 2024
 PR [#217](https://github.com/NOAA-EMC/RDASApp/pull/217): Sync RDASApp submodules with upstream repositories 
+* Nov. 19, 2024
+PR [#227](https://github.com/NOAA-EMC/RDASApp/pull/227): Sync RDASApp submodules with upstream repositories (required ufo and fv3-jedi fixes)
