@@ -31,3 +31,28 @@ git add sorc/ufo
 git commit -m "update sorc/ufo to hash XXXXX"
 git push
 ```
+
+4. check local submodule status and revert any submodule changes:
+```
+git submodule status
+```
+An example output:
+```
++ea390a0c902f499ce68d0fc380c1def10962a14d sorc/MPAS-Model (hfip_2024-14-gea390a0c9)   
++0af95df93aaadccb7a1432fc87f3f3aa537d0069 sorc/MPASSIT (heads/master-rrfsx)           
+ 1bdd90ea66b52ba710bef3d8fadc74b4d65c22b9 sorc/RDASApp (heads/develop)                
++fb6a965a33be6aba21a1b612d26a93ead934542d sorc/UPP (upp_v10.2.0-223-gfb6a965a)        
+ 335c76a111f84503e8b963abaf273ea8053645bb sorc/WPS (v4.6.0)
+```
+So we know three submodules were changed in the local copy. We can run the following command to revert any changes:
+```
+git submodule update --recursive sorc/MPAS-MODEL
+git submodule update --recursive sorc/UPP
+git submodule update --recursive sorc/MPASSIT
+```
+If we get errors similar as follows:
+```
+fatal: transport 'file' not allowed        
+fatal: Fetched in submodule path 'sorc/MPASSIT', but it did not contain a1859eb4948fe363b4db311a1d27af24a7b4e964. Direct fetching of that commit failed. 
+```
+It usually means that the remote URL for this submodule in the local copy is different from the current repository HEAD. The solution is to modify the file `.git/modules/sorc/MPASSIT/config` and update the URL in the `[remote "origin"]` section
