@@ -163,34 +163,11 @@ Then simply submit the job using:
 sbatch run_jedi.sh
 ```
 
-If successful, two files will be created in the run directory including `adpupa_hofx.nc4` and `ana.2024-05-27_00.00.00.nc`. 
+If successful, two files will be created in the run directory including `jdiag_adpupa.nc4` and `ana.2024-05-27_00.00.00.nc`. 
 
-The current yaml configurations also outputs the analysis increment file `mpas.inc.2024-05-27_00.00.00.nc` when you set the following line in the yaml: 
+The hybrid needs to read B_static information and also the ensemble information. The B_static files are located at data/B_static directory,
 
-```
-final:
-  diagnostics:
-    departures: oman
-  increment: 
-    geometry:
-      nml_file: "./namelist.atmosphere"
-      streams_file: "./streams.atmosphere"
-      deallocate non-da fields: true
-    output:
-      state component:
-        filename: "mpas.inc.$Y-$M-$D_$h.$m.$s.nc"
-        stream name: control
-```
-
-The hybrid needs to read B_Matrix information and also the ensemble information. The B_Matrix information (these files will be added to RDASApp in a future PR) is defined in:
-
-```
-_B_nicas : &BNicas         data/B_Matrix/nicas
-_B_stddev : &BStddev       data/B_Matrix/stddev/conus12km.mpas.stddev.nc
-_B_vbal : &BVbal           data/B_Matrix/vbal 
-```
-
-and background error part now has two components:
+the background error part now has two components:
 
 ```
   background error:
@@ -212,12 +189,6 @@ and background error part now has two components:
         value: 0.85 
 ```
 
-The two weight values can be adjusted to reflect the contribution of the Static B matrix and ensemble flow dependent information. We can also set one is 1.0 and the other is 0.0 to make it a pure 3DVar or pure 3DEnVar experiment. 
-
-Right now the static B Matrix files and the YAML file have not been added to RDASApp yet, you can refer to the following work directory on Hera for details.
-
-/scratch1/BMC/wrfruc/jjhu/rrfsv2/RDASApp_PRs/Hybrid/RDASApp/expr/mpas_2024052700
-
-The 3dvar, 3denvar and hybrid subdirectory are the pure 3DVAR, pure 3DEnVar and Hybrid runs. You can also use the python script plot_mpasjedi_increment.py to plot increment for air temperature, U and V at a specific level. 
+The two weight values can be adjusted to reflect the contribution of the Static B and ensemble flow dependent information. We can also set one is 1.0 and the other is 0.0 to make it a pure 3DVar or pure 3DEnVar experiment. 
 
 *If you have any questions on this MPASJEDI test case, you may [create an issue](https://github.com/NOAA-EMC/RDASApp/issues/new) at the RDASApp repository or send emails to Guoqing.Ge@noaa.gov or Samuel.Degelia@noaa.gov. 
