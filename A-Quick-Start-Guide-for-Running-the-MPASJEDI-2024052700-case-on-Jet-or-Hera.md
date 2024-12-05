@@ -165,9 +165,9 @@ sbatch run_jedi.sh
 
 If successful, two files will be created in the run directory including `jdiag_adpupa.nc4` and `ana.2024-05-27_00.00.00.nc`. 
 
-The hybrid needs to read B_static information and also the ensemble information. The B_static files are located at data/B_static directory,
+The hybrid needs to read B_static information and also the ensemble information. The B_static files are located at data/B_static directory.
 
-the background error part now has two components:
+The background error part now has two components:
 
 ```
   background error:
