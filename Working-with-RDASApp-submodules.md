@@ -55,4 +55,11 @@ If we get errors similar as follows:
 fatal: transport 'file' not allowed        
 fatal: Fetched in submodule path 'sorc/MPASSIT', but it did not contain a1859eb4948fe363b4db311a1d27af24a7b4e964. Direct fetching of that commit failed. 
 ```
-It usually means that the remote URL for this submodule in the local copy is different from the current repository HEAD. The solution is to modify the file `.git/modules/sorc/MPASSIT/config` and update the URL in the `[remote "origin"]` section
+It usually means that the remote URL for this submodule in the local copy is different from the current repository HEAD. The solution is to modify the file `.git/modules/sorc/MPASSIT/config` and update the URL in the `[remote "origin"]` section.   
+Another possibility is that the branch names, for example, in `.git/modules/sorc/iodaconv/config`, no longer exist in the given remote. Removing that part will help.
+For example, removing the following 3 lines solved a "failed" fetch error:
+```
+[branch "fix_bufr2ioda"]
+        remote = gge
+        merge = refs/heads/fix_bufr2ioda
+```
