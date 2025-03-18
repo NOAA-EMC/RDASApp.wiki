@@ -24,7 +24,7 @@ This script controls the observation-space yamls that are merged together for th
 
 ### 4. Run the ctests and update the test reference data
 
-Normally, the super yamls are only generated when RDASApp is built. However, the super yamls can also be regenerated using tools included in `rrfs-test/ush`. Once you have added your yaml to "gen_yaml_ctest.sh", you can update the input files for the ctests through: 
+Normally, the super yamls are only generated when RDASApp is built. However, the super yamls can also be regenerated using tools included in `rrfs-test/ush`. Once you have added your yaml to `gen_yaml_ctest.sh`, you can update the input files for the ctests through: 
 
 ```
 cd rrfs-test/ush
@@ -48,4 +48,4 @@ cd rrfs-test/ush
 ./update_ctest_refs.sh # To be added in PR #331
 ```
 
-This script will copy the test output files into `rrfs-test/testoutput`. Finally, please run the ctests again to ensure that they pass. If the tests pass, then please commit the updates to the test reference files in your PR (the super yamls in `rrfs-test/testinput` do not need to be committed). 
+This script will copy the test output files from the ctest run directories into `rrfs-test/testoutput`. Finally, please run the ctests again to ensure that they pass. If the tests pass, then please commit the updates to the test reference files in your PR (the super yamls in `rrfs-test/testinput` do not need to be committed). 
