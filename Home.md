@@ -13,7 +13,7 @@ Under development
 
 * [Running FV3‐JEDI or MPAS‐JEDI ctest and setting up an experiment](https://github.com/NOAA-EMC/RDASApp/wiki/Running-FV3%E2%80%90JEDI-or-MPAS%E2%80%90JEDI-ctest-and-setting-up-an-experiment)
 
-* [Adding new observation types for the RDASApp ctests](https://github.com/NOAA-EMC/RDASApp/wiki/Adding-new-observation-types-for-the-RDASApp-ctests)
+* [Updating the RDASApp ctests (adding new obs or updating test reference files)](https://github.com/NOAA-EMC/RDASApp/wiki/Updating-the-RDASApp-ctests-(adding-new-obs-or-updating-test-reference-files))
 
 * [Guide to using the RDAS "super" executables](https://github.com/NOAA-EMC/RDASApp/wiki/Guide-to-using-the-RDAS-%22super%22-executables)
 
