@@ -1,6 +1,6 @@
 RDASApp uses a method for merging individual observation-space yamls into one "super yaml" for its ctests. These super yamls are created from individual templates when RDASApp is built. If you have validated a new observation type and wish to add it to the RDASApp ctests, you will need to make a few changes in addition to adding the yaml for the new observation type. Please see the detailed list below for additional developments that need to be made during your PR. 
 
-NOTE: if you are just updating the observation-space yamls (i.e., not adding a new observation type), please skip to step #4. 
+**NOTE: if you are just updating the observation-space yamls (i.e., not adding a new observation type), please skip to step #4. **
 
 ### 1. Stage the data under `RDAS_DATA`
 
