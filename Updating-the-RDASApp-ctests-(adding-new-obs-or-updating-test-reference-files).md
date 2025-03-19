@@ -2,9 +2,9 @@ RDASApp uses a method for merging individual observation-space yamls into one "s
 
 NOTE: if you are just updating the observation-space yamls (i.e., not adding a new observation type), please skip to step #4.
 
-### 1. Stage the data under `RDAS_DATA`
+### 1. Stage the new observation data under `RDAS_DATA`
 
-This step can be done by contacting someone on the fix file management team (Guoqing Ge, Samuel Degelia, or Donald Lippi). You can also include the path to this data in your PR so that we can update the staged data on each machine. 
+This step can be done by contacting someone on the fix file management team (Guoqing Ge, Samuel Degelia, or Donald Lippi). You can also include the path to this data in your PR so that we can update the staged data on each machine. Please follow a similar naming convention to other observations: `ioda_${instrument}.nc`. 
 
 ### 2. Add the new observation-space yaml file under `rrfs-test/validated_yamls/templates/obtype_config`
 
