@@ -48,4 +48,6 @@ cd rrfs-test/ush
 ./update_ctest_refs.sh # To be added in PR #331
 ```
 
-This script will copy the test output files from the ctest run directories into `rrfs-test/testoutput`. Finally, please run the ctests again to ensure that they pass. If the tests pass, then please commit the updates to the test reference files in your PR (the super yamls in `rrfs-test/testinput` do not need to be committed). 
+This script will copy the test output files from the ctest run directories into `rrfs-test/testoutput`. 
+
+Finally, please run the ctests again to ensure that they pass. If the tests pass, then please commit the updates to the test reference files in your PR (the super yamls in `rrfs-test/testinput` do not need to be committed). 
