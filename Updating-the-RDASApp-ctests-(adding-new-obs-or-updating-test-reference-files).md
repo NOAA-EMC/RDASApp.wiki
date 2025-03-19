@@ -8,7 +8,7 @@ This step can be done by contacting someone on the fix file management team (Guo
 
 ### 2. Add the new observation-space yaml file under `rrfs-test/validated_yamls/templates/obtype_config`
 
-Please just include the lines of the yaml corresponding to the new observation you are adding (i.e., start the yaml with the line `- obs space:`). Also note that additional sections need to be included in the yaml such that the yaml can be used for both Var-based DA or EnKF. These include the `distribution` and `obs localizations` headers. Please see the example yamls already included in the `rrfs-test/validated_yamls/templates/obtype_config` directory. 
+Please just include the lines of the yaml corresponding to the new observation you are adding (i.e., start the yaml with the line `- obs space:`). Also note that additional sections need to be included in the yaml so that it can be used for both Var-based DA or EnKF. These include the `distribution` and `obs localizations` headers. Please see the example yamls already included in the `rrfs-test/validated_yamls/templates/obtype_config` directory. 
 
 Additionally, please do not include the `distribution` name directly in the yaml. Instead, please just use the following example below which allows the `@DISTRIBUTION@` string to be replaced when creating the super yaml. 
 
