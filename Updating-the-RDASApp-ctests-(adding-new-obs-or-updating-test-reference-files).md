@@ -28,7 +28,7 @@ Normally, the super yamls are only generated when RDASApp is built. However, the
 
 ```
 cd rrfs-test/ush
-./update_ctest_inputs.sh # updated in PR #331 to also run gen_yaml_ctest.sh
+./update_ctest_inputs.sh
 ```
 
 This script will regenerate the super yamls and copy them into the ctest run directories. Next, you can run the ctests through: 
@@ -45,7 +45,7 @@ Since you just updated the test input files, we expect the ctests to fail (unles
 
 ```
 cd rrfs-test/ush
-./update_ctest_refs.sh # To be added in PR #331
+./update_ctest_refs.sh
 ```
 
 This script will copy the test output files from the ctest run directories into `rrfs-test/testoutput`. 
