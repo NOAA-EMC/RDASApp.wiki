@@ -27,24 +27,19 @@ This script controls the observation-space yamls that are merged together for th
 Normally, the super yamls are only generated when RDASApp is built. However, the super yamls can also be regenerated using tools included in `rrfs-test/ush`. Once you have added your yaml to `gen_yaml_ctest.sh`, you can update the input files for the ctests through: 
 
 ```
-cd rrfs-test/ush
+cd ush
 ./update_ctest_inputs.sh
 ```
 
-This script will regenerate the super yamls and copy them into the ctest run directories. Next, you can run the ctests through: 
+This script will regenerate the super yamls and copy them into the ctest run directories. Next, you can run the ctests from the same directory using: 
 
 ```
-module use modulefiles
-module load RDAS/hera.intel.lua # platform-dependent, load a different module file if of another machine
-export SLURM_ACCOUNT=$account # for tcsh use: setenv SLURM_ACCOUNT $account
-cd build/rrfs-test
-ctest -j8 # Runs all available RRFS ctests
+./run_rrfs_tests.sh ${ACCOUNT} # account is the SLURM_ACCOUNT you wish to use (e.g., fv3-cam, wrfruc, etc.)
 ```
 
-Since you just updated the test input files, we expect the ctests to fail (unless the changes are minor). Please refer to `build/rrfs-test/Testing/Temporary/LastTest.log` to confirm that the failures are for expected reasons (such as a ReferenceMismatchError). You will next need to update the test reference files given the changes to the ctest. You can use the following script to do this: 
+Since you just updated the test input files, we expect the ctests to fail (unless the changes are minor). Please refer to `build/rrfs-test/Testing/Temporary/LastTest.log` to confirm that the failures are for expected reasons (such as a ReferenceMismatchError). You will next need to update the test reference files given the changes to the ctest. You can use the following script from the same `ush/` directory to do this: 
 
 ```
-cd rrfs-test/ush
 ./update_ctest_refs.sh
 ```
 
