@@ -243,3 +243,5 @@ PR [#194](https://github.com/NOAA-EMC/RDASApp/pull/194): Update RDASApp submodul
 PR [#217](https://github.com/NOAA-EMC/RDASApp/pull/217): Sync RDASApp submodules with upstream repositories 
 * Nov. 19, 2024
 PR [#227](https://github.com/NOAA-EMC/RDASApp/pull/227): Sync RDASApp submodules with upstream repositories (required ufo and fv3-jedi fixes)
+* April 14, 2025
+PR [#361](https://github.com/NOAA-EMC/RDASApp/pull/361): Sync RDASApp submodules with upstream repositories
