@@ -57,7 +57,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
 1. mpas
    - [https://github.com/MPAS-Dev/MPAS-Model](https://github.com/MPAS-Dev/MPAS-Model)
-      - TAG v8.2.1
+      - NOTE: In order to maintain sync of the MPAS version with rrfs-workflow, please only update this submodule in coordination with rrfs-workflow. Currently, we only expect model or model-related developers to update this submodule. 
 2. mpas-jedi
    - [https://github.com/JCSDA-internal/mpas-jedi](https://github.com/JCSDA-internal/mpas-jedi) and [https://github.com/jcsda/mpas-jedi.git](https://github.com/jcsda/mpas-jedi.git)
       - Head of the develop branch
@@ -91,7 +91,7 @@ Note: the repositories in JSCDA-intenal and JCSDA space are synced. We mostly fo
 
  Instructions for updating individual submodules can be found on the Wiki page: [working with RDASApp submodules](https://github.com/NOAA-EMC/RDASApp/wiki/Working-with-RDASApp-submodules)
 
-The submodules in RDASApp can also be bulk updated with a single command. First, edit `.gitmodules` and comment out any submodules that you do not want to update (such as the tagged versions of `MPAS`, `gsibec`, or `CRTM`). Then, you can run the following command from the base directory in RDASApp: 
+The submodules in RDASApp can also be bulk updated with a single command. First, edit `.gitmodules` and comment out any submodules that you do not want to update (such as `MPAS` or the tagged version of `CRTM`). Then, you can run the following command from the base directory in RDASApp: 
 
 ```
 cd RDASApp
