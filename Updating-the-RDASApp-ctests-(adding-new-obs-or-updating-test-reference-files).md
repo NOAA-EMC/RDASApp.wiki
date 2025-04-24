@@ -33,7 +33,7 @@ cd ush
 ./update_ctest_inputs.sh
 ```
 
-This script will regenerate the super yamls and copy them into the ctest run directories. Next, you can run the ctests from the same directory using: 
+This script will regenerate the super yamls and copy them into the ctest run directories. It will also link any new observations from Step 1 into the ctest run directories. Next, you can run the ctests from the same directory using: 
 
 ```
 ./run_rrfs_tests.sh ${ACCOUNT} # account is the SLURM_ACCOUNT you wish to use (e.g., fv3-cam, wrfruc, etc.)
