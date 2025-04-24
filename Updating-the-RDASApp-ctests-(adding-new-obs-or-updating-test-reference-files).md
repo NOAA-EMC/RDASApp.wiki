@@ -18,6 +18,8 @@ Additionally, please do not include the `distribution` name directly in the yaml
            halo size: 300e3
 ```
 
+Finally, we note that the name of the observation should follow a standardized form of `obsfile: "data/obs/ioda_${obtype}.nc"` where `${obtype}` is the name of the instrument (e.g., `msonet`, `abi_g16`, etc.). Please see the other yamls for examples. Also please include the double quotes around the file name. These settings are important for ensuring that any file name replacements are executed correctly (such as for the GETKF solver).  
+
 ### 3. Add the new observation type to the merging script in `rrfs-test/validated_yamls/gen_yaml_ctest.sh`
 
 This script controls the observation-space yamls that are merged together for the ctests when RDASApp is built. Please append your new yaml under the `obtype_configs` list at the top of this shell script. 
