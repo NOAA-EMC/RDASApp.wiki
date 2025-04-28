@@ -20,7 +20,7 @@ module use modulefiles/
 module load RDAS/hera.intel.lua # platform-dependent, see below
 ```
 
-Three environmental files are available: `hera.intel.lua  hercules.intel.lua  orion.intel.lua`
+Various environmental files are available including: `hera.intel.lua  hercules.intel.lua  orion.intel.lua  gaea.intel.lua  wcoss2.intel.lua`
 
 ### Running ctest
 ```
@@ -28,7 +28,7 @@ export SLURM_ACCOUNT=$account # for tcsh use: setenv SLURM_ACCOUNT $account
 cd RDASApp/build/rrfs-test
 ctest -j8 # Runs all available RRFS ctests
 ```
-Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.). 
+Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.). If running on WCOSS2, you will need to instead do `export PBS_ACCOUNT=$account`. 
 
 ### Getting test case data
 When you build using the `-r` option, it will copy the staged RRFS JEDI data to the following paths:
