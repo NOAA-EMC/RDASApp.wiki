@@ -3,6 +3,7 @@
 * NOAA RDHPCS Jet
 * NOAA RDHPCS Orion
 * NOAA RDHPCS Hercules
+* WCOSS2
 
 ### Currently supported dycores
 * FV3
