@@ -249,3 +249,5 @@ PR [#227](https://github.com/NOAA-EMC/RDASApp/pull/227): Sync RDASApp submodules
 PR [#361](https://github.com/NOAA-EMC/RDASApp/pull/361): Sync RDASApp submodules with upstream repositories
 * July 18, 2025
 PR [#417](https://github.com/NOAA-EMC/RDASApp/pull/417): Sync RDASApp submodules with upstream repositories
+* Sept. 10, 2025
+PR [#441](https://github.com/NOAA-EMC/RDASApp/pull/441): Sync RDASApp submodules with upstream repositories
